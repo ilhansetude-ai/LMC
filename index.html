@@ -1,0 +1,2525 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Life Moment Company · Locations courte durée à Aix-en-Provence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Google Translate -->
+<script>
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({ pageLanguage: 'fr', includedLanguages: 'en', autoDisplay: false }, 'gt_el');
+}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+<style>
+  .goog-te-banner-frame { display: none !important; }
+  body { top: 0 !important; }
+  .goog-te-gadget-simple { background: transparent !important; border: none !important; padding: 0 !important; }
+  .goog-te-gadget-simple span { color: inherit !important; font-family: '"JetBrains Mono", monospace' !important; font-size: 12px !important; }
+  .goog-te-menu-frame { box-shadow: 0 4px 24px rgba(0,0,0,.15) !important; }
+  #gt_el .goog-te-gadget { font-size: 0 !important; }
+</style>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  :root { --accent: #A06850; }
+  html { font-family: 'Inter', system-ui, sans-serif; color: #3A332C; background: #F5EDE0; scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+  ::selection { background: #A06850; color: #F5EDE0; }
+
+  @keyframes scrolldown {
+    0%   { transform: translateY(-100%); }
+    100% { transform: translateY(400%); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes slideIn {
+    from { transform: translateX(40px); opacity: 0; }
+    to   { transform: translateX(0); opacity: 1; }
+  }
+  @keyframes scrollUp {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-50%); }
+  }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: #F7F4EE; }
+  ::-webkit-scrollbar-thumb { background: #E8DFD0; }
+  ::-webkit-scrollbar-thumb:hover { background: #A85832; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+
+<script type="text/babel">
+// ─────────────────────────────────────────────────────────────────────────────
+// TWEAKS PANEL
+// ─────────────────────────────────────────────────────────────────────────────
+const __TWEAKS_STYLE = `
+  .twk-panel{position:fixed;right:16px;bottom:16px;z-index:2147483646;width:280px;
+    max-height:calc(100vh - 32px);display:flex;flex-direction:column;
+    background:rgba(250,249,247,.78);color:#29261b;
+    -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+    border:.5px solid rgba(255,255,255,.6);border-radius:14px;
+    box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 12px 40px rgba(0,0,0,.18);
+    font:11.5px/1.4 ui-sans-serif,system-ui,-apple-system,sans-serif;overflow:hidden}
+  .twk-hd{display:flex;align-items:center;justify-content:space-between;
+    padding:10px 8px 10px 14px;cursor:move;user-select:none}
+  .twk-hd b{font-size:12px;font-weight:600;letter-spacing:.01em}
+  .twk-x{appearance:none;border:0;background:transparent;color:rgba(41,38,27,.55);
+    width:22px;height:22px;border-radius:6px;cursor:default;font-size:13px;line-height:1}
+  .twk-x:hover{background:rgba(0,0,0,.06);color:#29261b}
+  .twk-body{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px;
+    overflow-y:auto;overflow-x:hidden;min-height:0;
+    scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.15) transparent}
+  .twk-body::-webkit-scrollbar{width:8px}
+  .twk-body::-webkit-scrollbar-track{background:transparent;margin:2px}
+  .twk-body::-webkit-scrollbar-thumb{background:rgba(0,0,0,.15);border-radius:4px;
+    border:2px solid transparent;background-clip:content-box}
+  .twk-row{display:flex;flex-direction:column;gap:5px}
+  .twk-row-h{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+  .twk-lbl{display:flex;justify-content:space-between;align-items:baseline;color:rgba(41,38,27,.72)}
+  .twk-lbl>span:first-child{font-weight:500}
+  .twk-val{color:rgba(41,38,27,.5);font-variant-numeric:tabular-nums}
+  .twk-sect{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:rgba(41,38,27,.45);padding:10px 0 0}
+  .twk-sect:first-child{padding-top:0}
+  .twk-field{appearance:none;width:100%;height:26px;padding:0 8px;
+    border:.5px solid rgba(0,0,0,.1);border-radius:7px;
+    background:rgba(255,255,255,.6);color:inherit;font:inherit;outline:none}
+  .twk-field:focus{border-color:rgba(0,0,0,.25);background:rgba(255,255,255,.85)}
+  select.twk-field{padding-right:22px;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='rgba(0,0,0,.5)' d='M0 0h10L5 6z'/></svg>");
+    background-repeat:no-repeat;background-position:right 8px center}
+  .twk-slider{appearance:none;-webkit-appearance:none;width:100%;height:4px;margin:6px 0;
+    border-radius:999px;background:rgba(0,0,0,.12);outline:none}
+  .twk-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+    width:14px;height:14px;border-radius:50%;background:#fff;
+    border:.5px solid rgba(0,0,0,.12);box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:default}
+  .twk-slider::-moz-range-thumb{width:14px;height:14px;border-radius:50%;
+    background:#fff;border:.5px solid rgba(0,0,0,.12);box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:default}
+  .twk-seg{position:relative;display:flex;padding:2px;border-radius:8px;
+    background:rgba(0,0,0,.06);user-select:none}
+  .twk-seg-thumb{position:absolute;top:2px;bottom:2px;border-radius:6px;
+    background:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.12);
+    transition:left .15s cubic-bezier(.3,.7,.4,1),width .15s}
+  .twk-seg button{appearance:none;position:relative;z-index:1;flex:1;border:0;
+    background:transparent;color:inherit;font:inherit;font-weight:500;min-height:22px;
+    border-radius:6px;cursor:default;padding:4px 6px;line-height:1.2;overflow-wrap:anywhere}
+  .twk-toggle{position:relative;width:32px;height:18px;border:0;border-radius:999px;
+    background:rgba(0,0,0,.15);transition:background .15s;cursor:default;padding:0}
+  .twk-toggle[data-on="1"]{background:#34c759}
+  .twk-toggle i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;
+    background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+  .twk-toggle[data-on="1"] i{transform:translateX(14px)}
+  .twk-btn{appearance:none;height:26px;padding:0 12px;border:0;border-radius:7px;
+    background:rgba(0,0,0,.78);color:#fff;font:inherit;font-weight:500;cursor:default}
+  .twk-btn:hover{background:rgba(0,0,0,.88)}
+  .twk-swatch{appearance:none;-webkit-appearance:none;width:56px;height:22px;
+    border:.5px solid rgba(0,0,0,.1);border-radius:6px;padding:0;cursor:default;
+    background:transparent;flex-shrink:0}
+  .twk-swatch::-webkit-color-swatch-wrapper{padding:0}
+  .twk-swatch::-webkit-color-swatch{border:0;border-radius:5.5px}
+  .twk-swatch::-moz-color-swatch{border:0;border-radius:5.5px}
+`;
+
+function useTweaks(defaults) {
+  const [values, setValues] = React.useState(defaults);
+  const setTweak = React.useCallback((keyOrEdits, val) => {
+    const edits = typeof keyOrEdits === 'object' && keyOrEdits !== null
+      ? keyOrEdits : { [keyOrEdits]: val };
+    setValues((prev) => ({ ...prev, ...edits }));
+  }, []);
+  return [values, setTweak];
+}
+
+function TweaksPanel({ title = 'Tweaks', children }) {
+  const [open, setOpen] = React.useState(false);
+  const dragRef = React.useRef(null);
+  const offsetRef = React.useRef({ x: 16, y: 16 });
+  const PAD = 16;
+
+  const clampToViewport = React.useCallback(() => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const w = panel.offsetWidth, h = panel.offsetHeight;
+    const maxRight = Math.max(PAD, window.innerWidth - w - PAD);
+    const maxBottom = Math.max(PAD, window.innerHeight - h - PAD);
+    offsetRef.current = {
+      x: Math.min(maxRight, Math.max(PAD, offsetRef.current.x)),
+      y: Math.min(maxBottom, Math.max(PAD, offsetRef.current.y)),
+    };
+    panel.style.right = offsetRef.current.x + 'px';
+    panel.style.bottom = offsetRef.current.y + 'px';
+  }, []);
+
+  React.useEffect(() => {
+    if (!open) return;
+    clampToViewport();
+    const ro = new ResizeObserver(clampToViewport);
+    ro.observe(document.documentElement);
+    return () => ro.disconnect();
+  }, [open, clampToViewport]);
+
+  React.useEffect(() => {
+    const onMsg = (e) => {
+      const t = e?.data?.type;
+      if (t === '__activate_edit_mode') setOpen(true);
+      else if (t === '__deactivate_edit_mode') setOpen(false);
+    };
+    window.addEventListener('message', onMsg);
+    window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+    return () => window.removeEventListener('message', onMsg);
+  }, []);
+
+  const onDragStart = (e) => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const r = panel.getBoundingClientRect();
+    const sx = e.clientX, sy = e.clientY;
+    const startRight = window.innerWidth - r.right;
+    const startBottom = window.innerHeight - r.bottom;
+    const move = (ev) => {
+      offsetRef.current = { x: startRight - (ev.clientX - sx), y: startBottom - (ev.clientY - sy) };
+      clampToViewport();
+    };
+    const up = () => { window.removeEventListener('mousemove', move); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', move);
+    window.addEventListener('mouseup', up);
+  };
+
+  if (!open) return null;
+  return (
+    <>
+      <style>{__TWEAKS_STYLE}</style>
+      <div ref={dragRef} className="twk-panel" style={{ right: offsetRef.current.x, bottom: offsetRef.current.y }}>
+        <div className="twk-hd" onMouseDown={onDragStart}>
+          <b>{title}</b>
+          <button className="twk-x" onMouseDown={(e) => e.stopPropagation()} onClick={() => setOpen(false)}>✕</button>
+        </div>
+        <div className="twk-body">{children}</div>
+      </div>
+    </>
+  );
+}
+
+function TweakSection({ label }) {
+  return <div className="twk-sect">{label}</div>;
+}
+
+function TweakRow({ label, value, children, inline = false }) {
+  return (
+    <div className={inline ? 'twk-row twk-row-h' : 'twk-row'}>
+      <div className="twk-lbl">
+        <span>{label}</span>
+        {value != null && <span className="twk-val">{value}</span>}
+      </div>
+      {children}
+    </div>
+  );
+}
+
+function TweakSlider({ label, value, min = 0, max = 100, step = 1, unit = '', onChange }) {
+  return (
+    <TweakRow label={label} value={`${value}${unit}`}>
+      <input type="range" className="twk-slider" min={min} max={max} step={step}
+             value={value} onChange={(e) => onChange(Number(e.target.value))} />
+    </TweakRow>
+  );
+}
+
+function TweakToggle({ label, value, onChange }) {
+  return (
+    <div className="twk-row twk-row-h">
+      <div className="twk-lbl"><span>{label}</span></div>
+      <button type="button" className="twk-toggle" data-on={value ? '1' : '0'}
+              role="switch" aria-checked={!!value} onClick={() => onChange(!value)}><i /></button>
+    </div>
+  );
+}
+
+function TweakRadio({ label, value, options, onChange }) {
+  const trackRef = React.useRef(null);
+  const [dragging, setDragging] = React.useState(false);
+  const opts = options.map((o) => (typeof o === 'object' ? o : { value: o, label: o }));
+  const idx = Math.max(0, opts.findIndex((o) => o.value === value));
+  const n = opts.length;
+  const valueRef = React.useRef(value);
+  valueRef.current = value;
+
+  const segAt = (clientX) => {
+    const r = trackRef.current.getBoundingClientRect();
+    const i = Math.floor(((clientX - r.left - 2) / (r.width - 4)) * n);
+    return opts[Math.max(0, Math.min(n - 1, i))].value;
+  };
+
+  const onPointerDown = (e) => {
+    setDragging(true);
+    const v0 = segAt(e.clientX);
+    if (v0 !== valueRef.current) onChange(v0);
+    const move = (ev) => { if (!trackRef.current) return; const v = segAt(ev.clientX); if (v !== valueRef.current) onChange(v); };
+    const up = () => { setDragging(false); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
+
+  return (
+    <TweakRow label={label}>
+      <div ref={trackRef} role="radiogroup" onPointerDown={onPointerDown}
+           className={dragging ? 'twk-seg dragging' : 'twk-seg'}>
+        <div className="twk-seg-thumb"
+             style={{ left: `calc(2px + ${idx} * (100% - 4px) / ${n})`, width: `calc((100% - 4px) / ${n})` }} />
+        {opts.map((o) => (
+          <button key={o.value} type="button" role="radio" aria-checked={o.value === value}>{o.label}</button>
+        ))}
+      </div>
+    </TweakRow>
+  );
+}
+
+function TweakSelect({ label, value, options, onChange }) {
+  return (
+    <TweakRow label={label}>
+      <select className="twk-field" value={value} onChange={(e) => onChange(e.target.value)}>
+        {options.map((o) => {
+          const v = typeof o === 'object' ? o.value : o;
+          const l = typeof o === 'object' ? o.label : o;
+          return <option key={v} value={v}>{l}</option>;
+        })}
+      </select>
+    </TweakRow>
+  );
+}
+
+function TweakColor({ label, value, onChange }) {
+  return (
+    <div className="twk-row twk-row-h">
+      <div className="twk-lbl"><span>{label}</span></div>
+      <input type="color" className="twk-swatch" value={value} onChange={(e) => onChange(e.target.value)} />
+    </div>
+  );
+}
+
+function TweakButton({ label, onClick }) {
+  return <button type="button" className="twk-btn" onClick={onClick}>{label}</button>;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// HELPERS
+// ─────────────────────────────────────────────────────────────────────────────
+function imgUrl(url, width) {
+  if (!url) return url;
+  if (!url.startsWith('http')) return url;
+  if (url.includes('?im_w=')) return url;
+  return `${url}?im_w=${width}`;
+}
+
+function imgFallback(e) {
+  const src = e.target.src;
+  if (src.includes('?im_w=')) {
+    e.target.onerror = null;
+    e.target.src = src.split('?')[0];
+  }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// DATA
+// ─────────────────────────────────────────────────────────────────────────────
+const APARTMENTS = [
+  {
+    id: 1,
+    name: 'Le « Cosy »',
+    airbnbUrl: "https://www.airbnb.fr/rooms/53871158",
+    bookingUrl: "",
+    location: "Centre historique",
+    surface: 43,
+    bedrooms: 1,
+    guests: 4,
+    price: 95,
+    rating: 4.85,
+    reviews: 234,
+    favorite: true,
+    description: "Bienvenue dans un véritable écrin de douceur, pensé pour rendre votre séjour aussi confortable que mémorable.",
+    descriptionRich: `Bienvenue dans un véritable écrin de douceur, pensé pour rendre votre séjour aussi confortable que mémorable.
+Idéalement situé en plein centre historique, dans une rue calme, vous êtes à quelques pas des lieux emblématiques d'Aix : le Cours Mirabeau, les Allées Provençales et les Thermes Sextius (moins de 200m).
+👉 Un équilibre parfait entre animation et tranquillité.
+👉 Parking gratuit à 10 min à pied.
+
+✨ Le logement
+
+Un 2 pièces de 43m², entièrement pensé pour votre confort :
+• 🛋️ Séjour cosy avec canapé convertible (2 couchages)
+• ❄️ Climatisation réversible
+• 🍽️ Cuisine ouverte équipée (four, induction, lave-vaisselle…)
+• 🍴 Table bar pour vos repas
+• 🛏️ Chambre cocooning avec matelas Bultex + climatisation
+• 🚿 Salle de bain haut de gamme (travertin, douche ciel de pluie)
+Un espace chaleureux, fonctionnel et apaisant.
+
+🎁 Équipements inclus
+
+Pour un séjour sans contrainte :
+• Linge de lit & serviettes
+• Café, lessive, capsules lave-vaisselle
+• WiFi + TV connectée
+• Machine à café, bouilloire, grille-pain
+• Lave-linge, fer, sèche-linge
+👶 Lit bébé & chaise haute sur demande
+
+🕊️ L'expérience
+
+Nous n'avons pas appelé cet appartement « Le Cosy » par hasard.
+Chaque détail a été pensé pour créer une atmosphère chaleureuse, intime et reposante.
+Ici, vous vous sentez bien dès les premières minutes.
+
+ℹ️ Infos pratiques
+
+✔️ Logement entier à votre disposition
+✔️ Rue calme en hypercentre
+✔️ Parking gratuit à 10 min
+⚠️ Attention à ne pas laisser les clés à l'intérieur
+
+Posez vos valises, respirez… et profitez d'Aix en toute sérénité.`,
+    amenities: ["Wi-Fi fibre", "Climatisation", "Parking privé", "Cuisine équipée", "Lave-linge", "TV écran plat", "Draps & serviettes", "Café & thé"],
+    checkin: "16h00", checkout: "11h00",
+    images: [
+      "Le Cosy/49576b7a-e9b4-4d7f-a6f8-73db2b876212.avif",
+      "Le Cosy/4928107c-5708-42cd-b2a9-f42b97f3fb2b.avif",
+      "Le Cosy/74c4323e-21be-462e-ad21-53cc8ba8a9f4.avif",
+      "Le Cosy/8eeb1f66-c79c-4875-b676-d8050f5a8a1f.avif",
+      "Le Cosy/03b9d9f4-6b39-48e7-87e2-ad5556f20c0a.avif",
+      "Le Cosy/0bc41b12-7800-4fed-ac28-bbb47aad12d9.avif",
+      "Le Cosy/153c6420-4d0b-4922-8173-55ef75ac0f0c.avif",
+      "Le Cosy/8f3b8cdb-56f1-44c2-9c29-fc8b15cca282.avif",
+      "Le Cosy/c703d28d-1375-46c0-8ac2-a6cf09e4a7ce.avif",
+      "Le Cosy/9f4ee115-8b88-41f6-a910-7b82ee43f956.avif",
+      "Le Cosy/1d6c0332-3052-4a52-9194-af35612dc0fe.avif",
+      "Le Cosy/37b61b53-3c16-4343-b858-1fc50affda10.avif",
+      "Le Cosy/383bf1e6-5b37-4f0e-8237-b60cdab6008f.avif",
+      "Le Cosy/4e44e40a-2ccb-4e8b-83bf-e7b43c758128.avif",
+      "Le Cosy/5845b6e9-b080-4acd-93e9-df933c13c250.avif",
+      "Le Cosy/70e1c5db-4ec5-4cae-bf46-86b6fbaa62cf.avif",
+      "Le Cosy/7f87bf1f-0a2b-4bd7-af26-454462451f51.avif",
+      "Le Cosy/89494db5-19b3-478e-a8ce-017889d5af78.avif",
+      "Le Cosy/c8148cec-9507-473f-b950-7ed540a7e635.avif",
+      "Le Cosy/d0014152-5631-413a-890d-1d657a65714c.avif",
+      "Le Cosy/9f4ee115-8b88-41f6-a910-7b82ee43f956 (1).avif",
+    ]
+  },
+  {
+    id: 2,
+    name: "La Plume",
+    airbnbUrl: "https://www.airbnb.fr/rooms/1479152725088873987",
+    bookingUrl: "",
+    location: "Résidence Les Hespérides",
+    surface: 45,
+    bedrooms: 1,
+    guests: 5,
+    price: 110,
+    rating: 4.90,
+    reviews: 20,
+    favorite: true,
+    description: "Bienvenue dans un lieu rare, où chaque détail a été pensé pour offrir repos, confort et harmonie.",
+    descriptionRich: `Bienvenue dans un lieu rare, où chaque détail a été pensé pour offrir repos, confort et harmonie.
+À seulement 2 minutes à pied du Cours Mirabeau, cet appartement de standing climatisé vous accueille dans un calme absolu, au sein d'une résidence haut de gamme avec ascenseur, sécurité 24h/24 et garage fermé — un privilège en plein centre.
+Ici, tout est calme. Tout est fluide. Tout est pensé pour vous.
+
+✨ Le logement
+
+Un espace lumineux, moderne et épuré, pensé pour le confort :
+• Salon élégant, parquet, cuisine ouverte équipée
+• Chambre paisible avec literie haut de gamme
+• Salle de bain moderne et fonctionnelle
+• TV Frame (Netflix, Prime, Molotov) + WiFi rapide
+• Climatisation
+• Garage fermé avec accès ascenseur
+
+🏛️ Expérience résidence
+
+Profitez d'un cadre sécurisé et privilégié :
+• Accueil & sécurité 24h/24
+• Jardin intérieur calme
+• Room service (repas complet ~10€, sur réservation)
+• Bibliothèque, journaux, activités (concerts, événements)
+
+🕊️ Atmosphère
+
+La résidence, en partie occupée par des seniors, garantit une ambiance paisible, respectueuse et silencieuse.
+Parfait pour se ressourcer au cœur d'Aix.
+
+🎁 Inclus
+
+Linge, serviettes, ménage professionnel, check-in flexible et conseils personnalisés.
+
+Entrez, respirez, ralentissez.
+Une parenthèse de douceur au cœur de la Provence.`,
+    amenities: ["Wi-Fi fibre", "Climatisation", "Parking", "Cuisine équipée", "Lave-linge", "TV", "Draps & serviettes", "Produits d'accueil"],
+    checkin: "16h00", checkout: "11h00",
+    images: [
+      "La plume /03c6b9b5-9dd7-4a10-8e11-d792a9381c8d.avif",
+      "La plume /341e36a0-d5e0-47cf-9f41-edea9aa741e9.avif",
+      "La plume /4ffc0a96-3065-4eb9-9812-3c8508a86b75.avif",
+      "La plume /807a130a-a78c-487b-a167-3d60c3cb3e54.avif",
+      "La plume /70b463eb-652f-4b36-a8f4-b348cd78c83b.avif",
+      "La plume /5c7d6855-bae1-4614-842a-084697a7cd11.avif",
+      "La plume /0546910f-4947-47de-85cb-6016ac590dbb.avif",
+      "La plume /0d949e15-db96-4bb4-b0e6-c80eb3e64e3e.avif",
+      "La plume /0e23c8f0-dafb-40be-a92f-311ebaf33be3.avif",
+      "La plume /0eaab7ae-49d5-48b1-b1df-2248e734ddd5.avif",
+      "La plume /23e8760b-1d8d-4bbe-ba5a-b54836ab239b.avif",
+      "La plume /2965a2d9-6ab8-4837-accf-2ac75526bfd0.avif",
+      "La plume /2f8e32b0-09d5-4f3e-99fd-eb6d9e6aa7c3.avif",
+      "La plume /43eadf9e-eeb8-4746-8edc-57d24fcc565f.avif",
+      "La plume /7a8e9b78-bd36-4004-b41f-bb14d4f7d7be.avif",
+      "La plume /845a0e92-f3fc-4ec3-8385-8b4576e80ca6.avif",
+      "La plume /8d3b7f7c-df6d-446f-9547-f651986c3d50.avif",
+      "La plume /8d8423cf-1b18-410f-8790-fce5e389aa00.avif",
+      "La plume /8eac6e7a-8eab-406b-809b-63a1f2c93211.avif",
+      "La plume /9024816b-6c07-4db6-9e30-36de5f5fa293.avif",
+      "La plume /91135063-de97-4da2-9e3b-7abdc31cdd72.avif",
+      "La plume /9637f190-6ce5-4bb2-aa82-1cfab0b8ce50.avif",
+      "La plume /98cee103-ec23-4866-a152-78139fe3e0c5.avif",
+      "La plume /995fb037-1db2-47c6-b6d1-d47908bd0853.avif",
+      "La plume /ac814278-2160-4abe-95dc-54536821e2d3.avif",
+      "La plume /b047bbd6-a644-4005-88ad-c459f80592f5.avif",
+      "La plume /b10e6c97-acc4-4dde-9cd9-8866120610ef.avif",
+      "La plume /b3a62818-33de-444c-accf-b2afa62215b4.avif",
+      "La plume /b57ecfd2-8563-42a9-9ba3-608f5d7bbb7c.avif",
+      "La plume /be47fdd1-d7e9-40a3-9e90-1d400a0e1b47.avif",
+      "La plume /bf6fdb29-7828-488a-86c7-17408cedbb2b.avif",
+      "La plume /bfc74802-1ef4-4b22-b7f8-27d333aa1b4a.avif",
+      "La plume /c54f4c29-3193-43e3-9488-8c692d102159.avif",
+      "La plume /ce8d5f0e-06f2-4563-beea-080985c7944f.avif",
+      "La plume /da631044-0fb4-4bb9-9904-85bc3820e2f3.avif",
+      "La plume /db1489f9-538f-467e-9bec-7e6f47c41d6f.avif",
+      "La plume /ea28993b-c2de-4f56-ba3d-e68b21b7d9e0.avif",
+      "La plume /f2cf83b2-92c5-4ba5-92a4-bca3b2452d32.avif",
+    ]
+  },
+  {
+    id: 3,
+    name: "Fraîcheur d'Aix",
+    airbnbUrl: "https://www.airbnb.fr/rooms/556539799479288841",
+    bookingUrl: "",
+    location: "Rue des Cordeliers",
+    surface: 55,
+    bedrooms: 1,
+    guests: 5,
+    price: 105,
+    rating: 4.72,
+    reviews: 179,
+    favorite: false,
+    description: "Bienvenue dans un spacieux cocon de 55m², pensé pour offrir confort, fraîcheur et sérénité au cœur du centre historique.",
+    descriptionRich: `Bienvenue dans un spacieux cocon de 55m², pensé pour offrir confort, fraîcheur et sérénité au cœur du centre historique.
+Idéalement situé à quelques pas du Cours Mirabeau, des Allées Provençales et des Thermes Sextius (≈ 200m), vous profitez d'un emplacement central tout en restant au calme.
+🚗 Parking gratuit à 10 min + parking payant à 50m
+
+✨ Le logement
+
+Un espace lumineux, fonctionnel et climatisé, idéal pour se sentir chez soi :
+• 🛋️ Séjour avec canapé convertible + lit d'appoint
+• ❄️ Climatisation + ventilateurs plafond
+• 🍽️ Cuisine ouverte équipée (four, induction, lave-vaisselle…)
+• 🍴 Table à manger 4 places
+• 🛏️ Chambre climatisée avec lit 140x200 neuf
+• 🚿 Salle de bain au style oriental avec ambiance lumineuse
+Un vrai cocon, agréable en été comme en hiver.
+
+🎁 Équipements inclus
+
+• Linge de lit & serviettes
+• Café Dolce Gusto, lessive, capsules
+• WiFi + TV connectée
+• Lave-linge séchant, fer, équipements complets
+👶 Lit bébé & chaise haute sur demande
+
+🚗 Stationnement
+
+• Place gratuite à 10 min à pied
+• Parking des Cardeurs à 50m (~25€/24h)
+
+🕊️ L'expérience
+
+Ce cocon a été pensé pour créer une atmosphère chaleureuse, pratique et reposante, en plein cœur d'Aix.
+
+ℹ️ Infos pratiques
+
+✔️ 1er étage (immeuble typique et calme)
+✔️ Logement entier
+❌ Fêtes interdites
+
+Posez vos valises, profitez de l'emplacement… et vivez Aix à pied.`,
+    amenities: ["Wi-Fi fibre", "Climatisation", "Parking", "Cuisine équipée", "Lave-linge", "TV", "Draps & serviettes", "Coffre-fort"],
+    checkin: "15h00", checkout: "11h00",
+    images: [
+      "Fraîcheur d'Aix/b56b5071-4ec8-406d-bb69-5eb79656c795.avif",
+      "Fraîcheur d'Aix/0b63b4c8-4ca5-43b6-815d-fd33133026f8.avif",
+      "Fraîcheur d'Aix/61fb3ffc-f36d-4d92-b97d-42e6dccc279d.avif",
+      "Fraîcheur d'Aix/688a9a25-942f-41d8-8fdf-fade57dd37e8.avif",
+      "Fraîcheur d'Aix/7e1aaa89-2cfb-405c-aed7-68f4ff03e43d.avif",
+      "Fraîcheur d'Aix/ca8ef0db-8d16-402c-90cb-fc5c028e7e9f.avif",
+      "Fraîcheur d'Aix/3fc441a5-f3d3-494f-8ba3-27689ac0f2e5.avif",
+      "Fraîcheur d'Aix/5c091041-554c-4705-8f4f-1419035475c0.avif",
+      "Fraîcheur d'Aix/6c20e428-c2ff-410b-b1b1-ee0f17cfdc45.avif",
+      "Fraîcheur d'Aix/79b9b9c8-6872-4f15-b6b6-2017e7410fc5.avif",
+      "Fraîcheur d'Aix/83cc2734-9936-4cb8-9471-0702afffe20f.avif",
+      "Fraîcheur d'Aix/954f8288-f8c4-4eda-8171-5dd4ea11c3de.avif",
+      "Fraîcheur d'Aix/a4bab69f-8af1-4fa6-916f-21198c179490.avif",
+      "Fraîcheur d'Aix/a5eb34d8-2975-4c9c-af9a-dbb8b499cca2.avif",
+      "Fraîcheur d'Aix/b7d7e8f7-c578-451a-8b7e-829f8a32afa7.avif",
+      "Fraîcheur d'Aix/b850e80d-e910-4ecf-8a27-06629179d5b4.avif",
+      "Fraîcheur d'Aix/cfa4821e-100b-4a48-bff1-99476f2787b7.avif",
+      "Fraîcheur d'Aix/dc7e3f19-0c36-4138-8cd2-7f709b693059.avif",
+      "Fraîcheur d'Aix/e3b78767-cbd4-4fa7-8d4a-34199459b0f4.avif",
+      "Fraîcheur d'Aix/e9a34463-1451-4be3-ab19-bf1854ebd0d8.avif",
+      "Fraîcheur d'Aix/f7232838-edf7-4898-85a2-74c8b5a04376.avif",
+      "Fraîcheur d'Aix/fd73f0ca-cc40-4b69-bd64-331992051f19.avif",
+    ]
+  },
+  {
+    id: 4,
+    name: "L'instant Suspendu",
+    airbnbUrl: "https://www.airbnb.fr/rooms/624516739970136049",
+    bookingUrl: "",
+    location: "Centre historique, vue panoramique",
+    surface: 80,
+    bedrooms: 3,
+    guests: 5,
+    price: 165,
+    rating: 4.53,
+    reviews: 134,
+    favorite: false,
+    description: "Bienvenue dans un lieu d'exception, pensé comme une parenthèse hors du temps.",
+    descriptionRich: `Bienvenue dans un lieu d'exception, pensé comme une parenthèse hors du temps.
+Au cœur du centre historique, à deux pas du Cours Mirabeau, « L'Instant Suspendu » est un triplex rare avec terrasse et vue dégagée sur les toits d'Aix.
+Un bien unique qui allie charme, calme et expérience.
+
+✨ Le logement
+
+Un appartement sur 3 niveaux, lumineux et plein de caractère :
+• 🌇 Terrasse rare en centre-ville avec salon extérieur
+• 🛋️ Séjour cosy avec canapé + cheminée fonctionnelle
+• ❄️ Climatisation réversible (séjour + 1 chambre)
+• 🍽️ Cuisine équipée (four, induction, lave-vaisselle…)
+• 🍴 Table à manger
+
+🛏️ Côté nuit
+
+• Chambre 1 : lit confortable + salle de bain attenante
+• Chambre 2 : lit simple + baignoire + coin bureau
+• Chambre 3 (mezzanine) : lit Queen size + vélux
+→ Dormez sous les toits, la tête dans les étoiles
+⚠️ Clim chambre 1 en mode ventilation uniquement (en cours de réparation)
+
+🎁 Équipements inclus
+
+• Linge de lit & serviettes
+• Café, lessive, capsules
+• WiFi + TV connectée
+• Lave-linge, cuisine complète
+👶 Lit bébé & chaise haute sur demande
+
+🏡 L'expérience
+
+Un café au soleil, un livre, un dîner en terrasse…
+Ici, chaque instant devient un moment suspendu.
+
+🚗 Stationnement
+
+• Place de parking gratuite à 10–12 min à pied (sur demande)
+
+ℹ️ Infos importantes
+
+✔️ Appartement en triplex
+✔️ 3ème étage sans ascenseur (immeuble typique aixois)
+✔️ Logement entier
+
+Les pieds sur terre, la tête dans les étoiles.
+Vivez Aix autrement, depuis ses toits.`,
+    amenities: ["Wi-Fi fibre", "Climatisation", "Parking", "Cuisine équipée", "Lave-linge", "TV", "Vue panoramique", "Draps & serviettes"],
+    checkin: "16h00", checkout: "11h00",
+    images: [
+      "Instant Suspendu/38bfaee2-a7d8-430a-a662-44b1e2114f9b.avif",
+      "Instant Suspendu/05ed4d06-4917-439d-aa32-5e89d2360339.avif",
+      "Instant Suspendu/24c7d598-2dbd-4a84-aa39-0cfeeda9636a.avif",
+      "Instant Suspendu/561f1e39-8dcd-49bb-8955-88c84fee03c1.avif",
+      "Instant Suspendu/6267b151-4aa4-4a9f-ba21-3310f975cafe.avif",
+      "Instant Suspendu/a650ce67-c889-4f4f-ad19-a678abd45ffd.avif",
+      "Instant Suspendu/ccf2e151-8cbc-4ba5-9ba0-baf27f09b160.avif",
+      "Instant Suspendu/7e2a95ff-e726-41a0-8893-2a7903bee085.avif",
+      "Instant Suspendu/abb3867b-1b79-4aeb-9c40-7ff7cc18cef6.avif",
+      "Instant Suspendu/b14ed423-8273-491c-9388-451a7fe064d1.avif",
+      "Instant Suspendu/06f02062-fce2-4569-a963-4d68c43cbcb3.avif",
+      "Instant Suspendu/0893c135-8d31-4f0c-995c-725d5e34fe81.avif",
+      "Instant Suspendu/272ec7a2-72dc-46f8-bfcc-6173f489d194.avif",
+      "Instant Suspendu/44497f2c-33d2-445c-84b3-121291994340.avif",
+      "Instant Suspendu/4b3464e4-d203-407d-a6a7-d030eb160395.avif",
+      "Instant Suspendu/6cd44e3e-0694-4b35-b1d3-a334c7f64f68.avif",
+      "Instant Suspendu/7557bc6d-cfff-4799-b9e4-be4d535a05f4.avif",
+      "Instant Suspendu/7739a0d8-6994-424e-bbca-5ff23206fd07.avif",
+      "Instant Suspendu/7ff9f336-f65e-44ae-8f49-8e2d3228a6c7.avif",
+      "Instant Suspendu/928dae51-56c3-45d4-96ce-2cc81c7d5c27.avif",
+      "Instant Suspendu/953de362-a8ff-46a5-8c4a-7f5f75a409e1.avif",
+      "Instant Suspendu/b80ba0a7-a58e-4e9a-9b18-1485d838a99a.avif",
+      "Instant Suspendu/ba28f5c2-0430-45ac-9f71-495621680c28.avif",
+      "Instant Suspendu/e13d59ee-d62f-4810-945d-743acc621884.avif",
+      "Instant Suspendu/e7fc50fd-8e51-456b-896b-00e30b56a5e6.avif",
+      "Instant Suspendu/f6d35969-36a1-4298-9e72-14962b3a7d94.avif",
+      "Instant Suspendu/fb397311-e875-45d8-bd11-9343bd4ccf29.avif",
+      "Instant Suspendu/fbb5986a-fa72-4871-97dc-e47c715efd51.avif",
+    ]
+  },
+  {
+    id: 5,
+    name: "L'Alchimiste",
+    airbnbUrl: "https://www.airbnb.fr/rooms/735555083182303669",
+    bookingUrl: "",
+    location: "Quartier des Prêcheurs",
+    surface: 70,
+    bedrooms: 1,
+    guests: 4,
+    price: 120,
+    rating: 4.79,
+    reviews: 131,
+    favorite: true,
+    description: "Laissez-vous séduire par cet écrin d'élégance, au cœur du centre historique d'Aix-en-Provence.",
+    descriptionRich: `Laissez-vous séduire par cet écrin d'élégance, au cœur du centre historique d'Aix-en-Provence.
+À seulement 20m du Cours Mirabeau et 100m de la Place des Prêcheurs, profitez d'une localisation ultra centrale dans une rue prestigieuse, tout en conservant confort et sérénité.
+Un bien rare : 70m², climatisation, parking gratuit et prestations haut de gamme.
+
+🌿 Le logement
+
+Un appartement spacieux, lumineux et parfaitement équipé :
+• ❄️ 3 climatisations réversibles (toutes les pièces)
+• 🛋️ Séjour élégant avec canapé modulable + coin bureau
+• 🍽️ Cuisine équipée (four, induction, lave-vaisselle…) + table 4 personnes
+• 🛏️ Chambre immense avec lit King Size (180x200) + TV
+• 🚿 Salle de bain moderne haut standing
+Un espace pensé pour allier confort, esthétique et fonctionnalité.
+
+🎁 Équipements inclus
+
+• Linge de lit & serviettes
+• Café, lessive, capsules
+• WiFi + TV connectée
+• Lave-linge, cuisine complète
+👶 Lit bébé & chaise haute sur demande
+
+🕊️ L'expérience
+
+Nous n'avons pas appelé cet appartement « L'Alchimiste » par hasard.
+Chaque détail a été pensé pour transformer votre séjour en une expérience harmonieuse, fluide et confortable.
+
+🚗 Stationnement
+
+• Place de parking gratuite à 5–10 min à pied
+
+ℹ️ Infos pratiques
+
+✔️ Logement entier
+✔️ Hyper centre historique
+✔️ Idéal couples, familles, professionnels
+
+Posez vos valises, vivez Aix à pied, et profitez d'un confort rare en plein centre.`,
+    amenities: ["Wi-Fi fibre", "Climatisation", "Parking privé", "Cuisine équipée", "Lave-linge", "TV", "Draps & serviettes", "Machine Nespresso"],
+    checkin: "16h00", checkout: "11h00",
+    images: [
+      "L'alchimiste/de25f24b-0c2b-44e8-a0a3-52dfbae2e9be.avif",
+      "L'alchimiste/4978f162-68b5-4171-8008-958355b919c4.avif",
+      "L'alchimiste/3b07acca-3f8c-47ac-ac6e-5c7771602d5b.avif",
+      "L'alchimiste/41eb4b6f-b63b-43dc-9ca5-69330644b7b2.avif",
+      "L'alchimiste/700d415d-31f1-4adb-98e0-bb68836bfef0.avif",
+      "L'alchimiste/a0a435a8-6060-481b-85a5-da27c9ac24e4.avif",
+      "L'alchimiste/b8750442-af0c-426d-a324-e0b3a854a7be.avif",
+      "L'alchimiste/11cc4abd-dd56-4a9e-8d27-be25767d0586.avif",
+      "L'alchimiste/5dc75c62-2d5f-4608-847c-af923e1676e4.avif",
+      "L'alchimiste/50fff17f-400a-4a46-8ce5-a1dac0345bb2.avif",
+      "L'alchimiste/03e611fd-be60-4d8c-b696-a78f0055f28d.avif",
+      "L'alchimiste/4485bcc0-e519-4dda-b6b8-21319dfba51c.avif",
+      "L'alchimiste/5b8fbc80-e5c4-4fb1-9676-fc671bfb3ca8.avif",
+      "L'alchimiste/5f1b8e90-0715-43b8-93bb-a50c3dbf3fa7.avif",
+      "L'alchimiste/6a22e4e1-304e-451d-ae3a-1544ac90fddc.avif",
+      "L'alchimiste/8c536d75-adeb-4cda-a298-6b0e81d5f642.avif",
+      "L'alchimiste/8ce72085-01ec-4bd7-86ce-174acf73a5e9.avif",
+      "L'alchimiste/8d026957-df27-42c5-ba0d-2ae9e54dfce7.avif",
+      "L'alchimiste/a350690a-4103-49d3-9d7a-27db66346af3.avif",
+      "L'alchimiste/adc21e76-cb62-4139-82ec-e6d21ef96394.avif",
+      "L'alchimiste/b75a6457-a42c-427e-ab46-fc4214d59779.avif",
+      "L'alchimiste/bacc701a-e0ff-4ac2-ab2f-0766c284ddda.avif",
+      "L'alchimiste/cc008938-4ff9-4c1d-b09e-c82cce4adfef.avif",
+      "L'alchimiste/ccc3749d-20e4-4b4d-9a3c-61b9aff1e964.avif",
+      "L'alchimiste/cd1f4ff8-3e2f-452b-87e3-ebf40af18646.avif",
+      "L'alchimiste/d2673b54-e39b-4bdf-af6b-80b709a3fbf6.avif",
+      "L'alchimiste/d31bf28b-3cb0-4518-b5d3-9cfd6964c9db.avif",
+      "L'alchimiste/d3b1046d-5ff7-41ce-93a5-3819ec2da658.avif",
+      "L'alchimiste/de8e9805-a67b-4c19-a608-6bead5332b38.avif",
+      "L'alchimiste/e9840c74-388a-4a66-8ba1-d00af6dd1985.avif",
+      "L'alchimiste/ef7ad867-e32b-422e-855d-31ee7b79537f.avif",
+    ]
+  },
+];
+
+const TESTIMONIALS = [
+  { id: 1, name: "Camille D.", origin: "Paris", stay: "Le Mirabeau · Avril 2026", quote: "Week-end parfait à Aix ! L'appartement est exactement comme sur les photos, super propre et bien situé. On a adoré le balcon le matin avec un café." },
+  { id: 2, name: "Marc & Julie", origin: "Lyon", stay: "Le Roi-René · Mars 2026", quote: "Venus en famille avec les enfants, l'appart est spacieux et on s'y sent comme chez nous. La proprio est super réactive et de très bon conseil pour les sorties." },
+  { id: 3, name: "Sophie R.", origin: "Bordeaux", stay: "Le Mazarin · Mars 2026", quote: "Petit cocon adorable au cœur du quartier Mazarin. Tout était impeccable à notre arrivée et on a reçu plein de bonnes adresses pour les restos. À refaire !" },
+  { id: 4, name: "Tom & Léa", origin: "Bruxelles", stay: "Les Quatre-Dauphins · Février 2026", quote: "Premier séjour à Aix et on a adoré. Studio mignon, central, et la vue sur la fontaine est un vrai plus. Merci pour l'accueil !" }
+];
+
+const ACTIVITIES = [
+  {
+    id: 1,
+    title: "Les Deux Garçons",
+    category: "Restaurant",
+    type: "restaurant",
+    price: "€€",
+    schedule: "7h – minuit",
+    distance: "Cours Mirabeau",
+    text: "La brasserie mythique d'Aix depuis 1792. Terrasse incontournable sur le Cours Mirabeau — Cézanne, Zola et Picasso s'y sont attablés. Café, petite restauration, cocktails au soleil.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Aix-_caf%C3%A9_des_deux_gar%C3%A7ons.jpg/960px-Aix-_caf%C3%A9_des_deux_gar%C3%A7ons.jpg",
+    tone: "stone"
+  },
+  {
+    id: 2,
+    title: "Le Formel",
+    category: "Restaurant",
+    type: "restaurant",
+    price: "€€€",
+    schedule: "Midi & soir (sf dim.)",
+    distance: "Rue Espariat",
+    text: "La grande table gastronomique d'Aix. Cuisine de marché dans un hôtel particulier du XVIIe siècle. Carte courte, produits d'exception, cave remarquable.",
+    image: "https://images.unsplash.com/photo-1550966871-3ed3cbe29913?w=800&q=80&fit=crop",
+    tone: "stone"
+  },
+  {
+    id: 3,
+    title: "La Part des Anges",
+    category: "Bar à vins",
+    type: "restaurant",
+    price: "€€",
+    schedule: "10h – 1h",
+    distance: "Rue d'Italie",
+    text: "La cave à vins naturels de référence à Aix. Sélection pointue de vignerons indépendants, planches de fromages affinés, ambiance chaleureuse et terrasse discrète.",
+    image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80&fit=crop",
+    tone: "sienna"
+  },
+  {
+    id: 4,
+    title: "Jacquou le Croquant",
+    category: "Restaurant",
+    type: "restaurant",
+    price: "€€",
+    schedule: "12h – 14h · 19h30 – 22h",
+    distance: "Rue de la Couronne",
+    text: "Le meilleur rapport qualité-prix d'Aix. Cuisine du terroir provençal généreuse — daube, pissaladière, fromages de pays. Salle voûtée, bonne cave du Lubéron.",
+    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80&fit=crop",
+    tone: "stone"
+  },
+  {
+    id: 5,
+    title: "Marché de la Richelme",
+    category: "À ne pas manquer",
+    type: "activite",
+    price: null,
+    schedule: "Tous les matins",
+    distance: "5 min à pied",
+    text: "Le marché provençal par excellence. Fruits, légumes, fromages de chèvre, olives et herbes — l'âme d'Aix se respire ici dès 7h30. Passez chez Béchard pour la meilleure calisson de la ville.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aix-Place_Richelme-bjs180807-02.jpg/960px-Aix-Place_Richelme-bjs180807-02.jpg",
+    tone: "sienna"
+  },
+  {
+    id: 6,
+    title: "Le Cours Mirabeau",
+    category: "Promenade",
+    type: "activite",
+    price: null,
+    schedule: "À toute heure",
+    distance: "Sous vos fenêtres",
+    text: "L'avenue mythique d'Aix, ses platanes centenaires, ses quatre fontaines et ses terrasses. La plus belle promenade du Sud. Flânez de la Rotonde à la fontaine du Roi-René.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Cours_Mirabeau%2C_Aix-en-Provence%2C_France.jpg/960px-Cours_Mirabeau%2C_Aix-en-Provence%2C_France.jpg",
+    tone: "stone"
+  },
+  {
+    id: 7,
+    title: "Thermes Sextius",
+    category: "Bien-être",
+    type: "activite",
+    price: "À partir de 45€",
+    schedule: "Sur réservation",
+    distance: "8 min à pied",
+    text: "Spa contemporain bâti sur les thermes romains du Ier siècle. Piscine thermale, hammam, soins du visage, massages aux huiles de Provence. Le luxe à deux pas.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Aix-Thermes_Sextius-bjs180804-03.jpg/960px-Aix-Thermes_Sextius-bjs180804-03.jpg",
+    tone: "stone"
+  },
+  {
+    id: 8,
+    title: "Atelier de Cézanne",
+    category: "Culture",
+    type: "activite",
+    price: "7,50€",
+    schedule: "10h – 18h",
+    distance: "15 min à pied",
+    text: "Là où le maître a peint ses dernières grandes compositions. Le décor est intact depuis sa mort en 1906 — chevalet, crâne, bouteilles. Réservez le matin, attendez-vous à être bouleversé.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Aix-Atelier_C%C3%A9zanne-bjs180816-05.jpg/960px-Aix-Atelier_C%C3%A9zanne-bjs180816-05.jpg",
+    tone: "olive"
+  },
+  {
+    id: 9,
+    title: "Musée Granet",
+    category: "Culture",
+    type: "activite",
+    price: "9€",
+    schedule: "10h – 19h (sf lundi)",
+    distance: "8 min à pied",
+    text: "Cézanne, Picasso, Giacometti — l'une des plus belles collections du Sud. Grandes expositions temporaires tout au long de l'année. Le musée préféré de mes voyageurs.",
+    image: "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=800&q=80&fit=crop",
+    tone: "stone"
+  },
+  {
+    id: 10,
+    title: "Montagne Sainte-Victoire",
+    category: "Nature",
+    type: "activite",
+    price: null,
+    schedule: "Lever du soleil – coucher",
+    distance: "20 min en voiture",
+    text: "La montagne de Cézanne, peinte plus de 80 fois. Partez tôt le matin depuis le Barrage Zola. Panorama exceptionnel à 945 m, vue sur toute la Provence. Emportez de l'eau.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sainte_Victoire_overlooking.jpg/960px-Sainte_Victoire_overlooking.jpg",
+    tone: "sand"
+  },
+  {
+    id: 11,
+    title: "Calanques de Cassis",
+    category: "Excursion",
+    type: "activite",
+    price: null,
+    schedule: "Journée entière",
+    distance: "45 min en voiture",
+    text: "Mer turquoise, falaises blanches, pins maritimes — un tableau méditerranéen. Bateau depuis Cassis (réserver en ligne) ou randonnée depuis les Baumettes. Indispensable.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Calanque_d%27En_Vau-Cassis.jpg/960px-Calanque_d%27En_Vau-Cassis.jpg",
+    tone: "olive"
+  },
+  {
+    id: 12,
+    title: "Place des Quatre-Dauphins",
+    category: "Promenade",
+    type: "activite",
+    price: null,
+    schedule: "À toute heure",
+    distance: "3 min à pied",
+    text: "La plus élégante des places d'Aix. Sa fontaine aux quatre dauphins (1667), ses hôtels particuliers et ses platanes forment l'un des décors les plus photographiés de la ville.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Aix_en_Provence_Quatre-Dauphins.jpg/960px-Aix_en_Provence_Quatre-Dauphins.jpg",
+    tone: "stone"
+  },
+  {
+    id: 13,
+    title: "Cathédrale Saint-Sauveur",
+    category: "Culture",
+    type: "activite",
+    price: null,
+    schedule: "8h – 18h",
+    distance: "10 min à pied",
+    text: "Chef-d'œuvre gothique et roman au cœur du vieil Aix. Cloître du XIIe siècle, triptyque du Buisson Ardent de Nicolas Froment — l'une des plus belles œuvres de la peinture française. Entrée libre.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Aix-en-Provence_-_Cath%C3%A9drale_Saint-Sauveur_-_Facade.jpg/800px-Aix-en-Provence_-_Cath%C3%A9drale_Saint-Sauveur_-_Facade.jpg",
+    tone: "stone"
+  },
+  {
+    id: 14,
+    title: "Quartier Mazarin",
+    category: "Promenade",
+    type: "activite",
+    price: null,
+    schedule: "À toute heure",
+    distance: "5 min à pied",
+    text: "Le quartier le plus élégant d'Aix, tracé au XVIIe siècle. Hôtels particuliers, fontaines discrètes, rues calmes au sud du Cours Mirabeau. La place des Quatre-Dauphins en est le cœur.",
+    image: "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=800&q=80&fit=crop",
+    tone: "stone"
+  },
+  {
+    id: 15,
+    title: "Fondation Vasarely",
+    category: "Culture",
+    type: "activite",
+    price: "13€",
+    schedule: "10h – 18h (sf mardi)",
+    distance: "15 min en bus",
+    text: "L'œuvre architecturale monumentale de Victor Vasarely. Sept grandes alvéoles hexagonales abritent 42 compositions cinétiques géantes. Un choc visuel unique. Navette depuis le centre.",
+    image: "https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800&q=80&fit=crop",
+    tone: "olive"
+  },
+  {
+    id: 16,
+    title: "Marché du Palais de Justice",
+    category: "À ne pas manquer",
+    type: "activite",
+    price: null,
+    schedule: "Sam. matin",
+    distance: "5 min à pied",
+    text: "Le marché aux livres et aux antiquités du samedi matin. Bouquinistes, vieilles cartes, objets chinés — une parenthèse hors du temps dans le centre historique.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Aix-Place_Verdun-bjs180807-02.jpg/800px-Aix-Place_Verdun-bjs180807-02.jpg",
+    tone: "sand"
+  },
+  {
+    id: 17,
+    title: "Cité du Livre",
+    category: "Culture",
+    type: "activite",
+    price: null,
+    schedule: "13h – 19h (sf dim.)",
+    distance: "10 min à pied",
+    text: "Centre culturel installé dans une ancienne filature. Médiathèque, librairies de seconde main, ateliers d'artistes et résidences d'auteurs. Programme riche tout au long de l'année.",
+    image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&fit=crop",
+    tone: "stone"
+  },
+  {
+    id: 18,
+    title: "Calissons du Roy René",
+    category: "À ne pas manquer",
+    type: "activite",
+    price: null,
+    schedule: "9h30 – 19h",
+    distance: "Cours Mirabeau",
+    text: "La confiserie emblématique d'Aix depuis 1890. Calissons, nougats et orangettes fabriqués à la main. Visite de l'atelier possible. Ramenez une boîte — ils ne durent pas longtemps.",
+    image: "https://images.unsplash.com/photo-1586985289906-406988974504?w=800&q=80&fit=crop",
+    tone: "sienna"
+  },
+  {
+    id: 19,
+    title: "Place de l'Hôtel de Ville",
+    category: "Promenade",
+    type: "activite",
+    price: null,
+    schedule: "À toute heure",
+    distance: "5 min à pied",
+    text: "La grande place centrale d'Aix avec son beffroi du XVIIe siècle et son hôtel de ville baroque. Le matin, le marché aux fleurs y est installé. Le soir, les terrasses s'animent.",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Aix-Hotel_de_ville-bjs180807-03.jpg/960px-Aix-Hotel_de_ville-bjs180807-03.jpg",
+    tone: "stone"
+  },
+  {
+    id: 20,
+    title: "Festival d'Art Lyrique",
+    category: "Culture",
+    type: "activite",
+    price: "À partir de 35€",
+    schedule: "Juillet",
+    distance: "Cour de l'Archevêché",
+    text: "L'un des plus grands festivals d'opéra du monde depuis 1948. Chaque été, la cour de l'Archevêché se transforme en théâtre à ciel ouvert. Réservez des mois à l'avance.",
+    image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80&fit=crop",
+    tone: "charcoal"
+  },
+];
+
+const REVIEWS = [
+  // Le Cosy
+  { apt: "Le « Cosy »", name: "Sophie L.", origin: "Paris", date: "Avril 2026", note: "★★★★★", text: "Appartement parfaitement situé, à deux pas de tout. Propre, calme malgré le centre-ville. La lumière provençale le matin est magique. Hôte très réactif." },
+  { apt: "Le « Cosy »", name: "Marc D.", origin: "Lyon", date: "Mars 2026", note: "★★★★★", text: "Conforme aux photos, arrivée autonome très pratique. Tout équipé, bon wifi. La rue est calme alors qu'on est en plein cœur d'Aix." },
+  { apt: "Le « Cosy »", name: "Anna B.", origin: "Bruxelles", date: "Février 2026", note: "★★★★★", text: "Cosy comme son nom l'indique ! Décoration soignée, cuisine bien équipée. À 200m de tout. On reviendra sans hésiter." },
+  { apt: "Le « Cosy »", name: "Thomas R.", origin: "Strasbourg", date: "Janvier 2026", note: "★★★★★", text: "Appartement propre, bien décoré, climatisé. Excellent rapport qualité-prix pour Aix. L'hôte répond très vite. Parfait séjour." },
+  { apt: "Le « Cosy »", name: "Céline M.", origin: "Marseille", date: "Décembre 2025", note: "★★★★★", text: "Petit 2 pièces idéal pour un couple. Situation exceptionnelle entre Cours Mirabeau et thermes. Très bien équipé. Merci !" },
+  { apt: "Le « Cosy »", name: "Laurent G.", origin: "Toulouse", date: "Novembre 2025", note: "★★★★★", text: "Troisième séjour ici — on ne change pas une formule gagnante. Appartement toujours impeccable, hôte aux petits soins." },
+  // La Plume
+  { apt: "La Plume", name: "Pierre V.", origin: "Genève", date: "Avril 2026", note: "★★★★★", text: "Résidence de très grand standing. Garderie 24h, restaurant, ascenseur — tout y est. L'appartement est magnifique, à 2 min du Cours Mirabeau." },
+  { apt: "La Plume", name: "Julie F.", origin: "Paris", date: "Mars 2026", note: "★★★★★", text: "Coup de cœur total. Calme absolu, confort haut de gamme, le garage fermé est un vrai plus. On se sent vraiment chouchoutés." },
+  { apt: "La Plume", name: "Caroline B.", origin: "Bordeaux", date: "Février 2026", note: "★★★★★", text: "Appartement exceptionnel dans une résidence avec services. La literie est parfaite, la cuisine très équipée. Hôte disponible et chaleureux." },
+  { apt: "La Plume", name: "Nicolas T.", origin: "Nantes", date: "Janvier 2026", note: "★★★★★", text: "Le meilleur séjour qu'on ait eu à Aix. Standing incroyable pour le prix. La sécurité 24h rassure, le jardin est magnifique." },
+  // Fraîcheur d'Aix
+  { apt: "Fraîcheur d'Aix", name: "Nathalie P.", origin: "Bordeaux", date: "Avril 2026", note: "★★★★★", text: "Grand appartement bien équipé. La clim est vraiment efficace en été. Très bon emplacement, tout à pied. On recommande vivement." },
+  { apt: "Fraîcheur d'Aix", name: "Raphaël K.", origin: "Toulouse", date: "Mars 2026", note: "★★★★★", text: "Appartement spacieux et propre. Bon wifi, belle cuisine équipée. On a passé une semaine parfaite à Aix, merci pour tout !" },
+  { apt: "Fraîcheur d'Aix", name: "Emilie S.", origin: "Lyon", date: "Février 2026", note: "★★★★★", text: "55m² en plein centre historique, c'est rare et précieux. Appartement frais (le nom ne ment pas !), bien agencé. Parfait pour la famille." },
+  { apt: "Fraîcheur d'Aix", name: "Arnaud L.", origin: "Paris", date: "Janvier 2026", note: "★★★★★", text: "Hôte très professionnel et disponible. Appartement propre, bien équipé. Emplacement idéal à 200m du Cours Mirabeau. On reviendra." },
+  // L'instant Suspendu
+  { apt: "L'instant Suspendu", name: "Hélène G.", origin: "Nantes", date: "Avril 2026", note: "★★★★★", text: "Vue incroyable depuis le 3ème étage. Appartement spacieux avec beaucoup de caractère. Parfait pour une famille. Vraiment suspendu sur les toits." },
+  { apt: "L'instant Suspendu", name: "Antoine D.", origin: "Paris", date: "Mars 2026", note: "★★★★★", text: "Logement exceptionnel au cœur d'Aix. Le charme est indéniable. Trois chambres pour 5 personnes, c'est idéal. Hôte réactif et attentionné." },
+  { apt: "L'instant Suspendu", name: "Mathieu C.", origin: "Montpellier", date: "Février 2026", note: "★★★★★", text: "On a adoré la vue sur les toits d'Aix. Grand appartement très bien situé. La déco est chaleureuse. À recommander pour les groupes." },
+  { apt: "L'instant Suspendu", name: "Valérie R.", origin: "Grenoble", date: "Janvier 2026", note: "★★★★★", text: "Séjour magique dans cet appartement suspendu. Espace généreux, bien équipé, hôte aux petits soins. Le Cours Mirabeau à 5 min à pied." },
+  // L'Alchimiste
+  { apt: "L'Alchimiste", name: "Isabelle C.", origin: "Toulouse", date: "Avril 2026", note: "★★★★★", text: "Appartement luxueux à 20m du Cours Mirabeau. Tout est haut de gamme — literie, décoration, équipements. Un vrai coup de cœur !" },
+  { apt: "L'Alchimiste", name: "David H.", origin: "Paris", date: "Mars 2026", note: "★★★★★", text: "Le meilleur appartement qu'on ait eu. 70m² épurés, mobilier de standing, lit immense. Hôte parfait. On repart avec des étoiles plein les yeux." },
+  { apt: "L'Alchimiste", name: "Camille P.", origin: "Bordeaux", date: "Février 2026", note: "★★★★★", text: "Dès l'entrée, on est bluffé par la qualité. La machine Nespresso, les draps premium, la déco raffinée — tout est pensé. Merci infiniment." },
+  { apt: "L'Alchimiste", name: "François M.", origin: "Lille", date: "Janvier 2026", note: "★★★★★", text: "Rue des Prêcheurs — l'une des plus belles adresses d'Aix. L'appartement est à la hauteur. Confort absolu, situation parfaite. On reviendra !" },
+];
+
+// ─────────────────────────────────────────────────────────────────────────────
+// COMPONENTS
+// ─────────────────────────────────────────────────────────────────────────────
+const { useState, useEffect, useRef } = React;
+
+function RichDescription({ text }) {
+  if (!text) return null;
+  const lines = text.split('\n');
+  const isEmoji = (c) => c && c.codePointAt(0) > 8000;
+  return (
+    <div className="space-y-1">
+      {lines.map((line, i) => {
+        const t = line.trim();
+        if (!t) return <div key={i} className="h-3" />;
+        const isBullet = t.startsWith('•') || t.startsWith('→');
+        const isCheckOrWarn = t.startsWith('✔️') || t.startsWith('⚠️') || t.startsWith('❌') || t.startsWith('👉') || t.startsWith('👶');
+        const isHeader = !isBullet && !isCheckOrWarn && t.length < 60 && isEmoji(t[0]);
+        if (isHeader) return (
+          <div key={i} className="text-[16px] font-semibold text-[#3A332C] mt-5 mb-1" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{t}</div>
+        );
+        if (isBullet) return (
+          <div key={i} className="flex gap-2 text-[14px] text-[#3A332C]/75 leading-relaxed pl-1">{t}</div>
+        );
+        if (isCheckOrWarn) return (
+          <div key={i} className="text-[14px] text-[#3A332C]/75 leading-relaxed">{t}</div>
+        );
+        return <p key={i} className="text-[14px] text-[#3A332C]/75 leading-relaxed">{t}</p>;
+      })}
+    </div>
+  );
+}
+
+function ImagePlaceholder({ caption, ratio = "4/3", tone = "stone", className = "" }) {
+  const tones = {
+    stone:   { bg: "#E8D9C2", stripe: "#DBC9AD", text: "#7A6B5C" },
+    sand:    { bg: "#EDE0CC", stripe: "#DEC8AB", text: "#8A7866" },
+    sienna:  { bg: "#E8C5A0", stripe: "#C9A04A", text: "#6B4A35" },
+    olive:   { bg: "#D4C4A0", stripe: "#C9B690", text: "#7A6B4A" },
+    charcoal:{ bg: "#3A332C", stripe: "#4A4138", text: "#E8D9C2" }
+  };
+  const t = tones[tone] || tones.stone;
+  const id = `s${Math.random().toString(36).slice(2, 9)}`;
+  return (
+    <div className={`relative overflow-hidden ${className}`} style={{ aspectRatio: ratio, backgroundColor: t.bg }}>
+      <svg width="100%" height="100%" className="absolute inset-0">
+        <defs>
+          <pattern id={id} patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="14" stroke={t.stripe} strokeWidth="6" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill={`url(#${id})`} opacity="0.55" />
+      </svg>
+      <div className="absolute inset-0 flex items-end p-5">
+        <span className="text-[10px] tracking-[0.18em] uppercase font-mono" style={{ color: t.text, fontFamily: '"JetBrains Mono", monospace' }}>{caption}</span>
+      </div>
+    </div>
+  );
+}
+
+function Header({ onReserve, onNavigate }) {
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 60);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const links = [
+    { label: "Les appartements", href: "#collection", isPage: true },
+    { label: "À voir à Aix",     href: "#a-voir" },
+    { label: "Avis",             href: "#testimonials" },
+    { label: "Contact",          href: "#contact" },
+  ];
+
+  const scrollTo = (e, href) => {
+    e.preventDefault();
+    const el = document.querySelector(href);
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+    setMenuOpen(false);
+  };
+
+  return (
+    <header className={`fixed top-0 inset-x-0 z-40 transition-all duration-500 ${scrolled ? "bg-[#F5EDE0]/95 backdrop-blur-md border-b border-[#E8D9C2]" : "bg-transparent"}`}>
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+        <a href="#" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('home'); }} className="flex items-center gap-2">
+          <span className={`text-[22px] tracking-tight transition-colors ${scrolled ? "text-[#3A332C]" : "text-[#F5EDE0]"}`} style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>
+            LifeMoment<span style={{ fontStyle: 'italic', fontWeight: 300 }}>Company</span>
+          </span>
+        </a>
+
+        <nav className="hidden lg:flex items-center gap-10">
+          {links.map((l) => (
+            <a key={l.label} href={l.href}
+              onClick={l.isPage ? (e) => { e.preventDefault(); onNavigate && onNavigate('apartments'); } : (e) => scrollTo(e, l.href)}
+              className={`text-[13px] tracking-wide transition-colors ${scrolled ? "text-[#3A332C]/80 hover:text-[#A06850]" : "text-[#F5EDE0]/85 hover:text-white"}`}>{l.label}</a>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-4">
+          <div id="gt_el" className={`hidden md:flex items-center text-[12px] tracking-wide ${scrolled ? "text-[#3A332C]/70" : "text-[#F5EDE0]/80"}`}></div>
+          <button onClick={onReserve} className={`px-6 py-3 text-[12px] tracking-[0.18em] uppercase transition-all duration-300 ${scrolled ? "bg-[#3A332C] text-[#F5EDE0] hover:bg-[#A06850]" : "bg-[#F5EDE0] text-[#3A332C] hover:bg-[#A06850] hover:text-white"}`}>
+            Réserver
+          </button>
+          <button onClick={() => setMenuOpen(true)} className={`lg:hidden p-2 ${scrolled ? "text-[#3A332C]" : "text-[#F5EDE0]"}`} aria-label="Menu">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <line x1="2" y1="6" x2="20" y2="6" stroke="currentColor" strokeWidth="1.4" />
+              <line x1="2" y1="12" x2="20" y2="12" stroke="currentColor" strokeWidth="1.4" />
+              <line x1="2" y1="18" x2="20" y2="18" stroke="currentColor" strokeWidth="1.4" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {menuOpen && (
+        <div className="fixed inset-0 z-50 bg-[#F5EDE0] lg:hidden flex flex-col">
+          <div className="flex items-center justify-between px-6 h-20 border-b border-[#E8D9C2]">
+            <span style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 22 }} className="text-[#3A332C]">LifeMoment<span style={{ fontStyle: 'italic', fontWeight: 300 }}>Company</span></span>
+            <button onClick={() => setMenuOpen(false)} className="text-[#3A332C] text-2xl">×</button>
+          </div>
+          <nav className="flex flex-col p-8 gap-6">
+            {links.map((l) => (
+              <a key={l.label} href={l.href}
+                onClick={l.isPage ? (e) => { e.preventDefault(); setMenuOpen(false); onNavigate && onNavigate('apartments'); } : (e) => scrollTo(e, l.href)}
+                className="text-3xl text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{l.label}</a>
+            ))}
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+}
+
+function SearchForm({ onSearch, onCalendar }) {
+  const [arrival, setArrival] = useState("");
+  const [departure, setDeparture] = useState("");
+  const [guests, setGuests] = useState(2);
+  const [open, setOpen] = useState(null);
+
+  const today = new Date(2026, 4, 4);
+  const monthNames = ["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+  const dayNames = ["L","M","M","J","V","S","D"];
+  const d0 = new Date(today.getFullYear(), today.getMonth(), 1);
+  const startDay = (d0.getDay() + 6) % 7;
+  const daysInMonth = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
+  const days = [...Array(startDay).fill(null), ...Array.from({length: daysInMonth}, (_, i) => i + 1)];
+  const monthLabel = `${monthNames[today.getMonth()]} ${today.getFullYear()}`;
+
+  const pickDate = (day) => {
+    const str = `${day} ${monthNames[today.getMonth()].toLowerCase()} ${today.getFullYear()}`;
+    if (open === "arrival") { setArrival(str); setOpen("departure"); }
+    else if (open === "departure") { setDeparture(str); setOpen(null); }
+  };
+
+  const fields = [
+    { key: "arrival",   label: "Arrivée",    value: arrival || "Sélectionner" },
+    { key: "departure", label: "Départ",     value: departure || "Sélectionner" },
+    { key: "guests",    label: "Voyageurs",  value: `${guests} ${guests > 1 ? "adultes" : "adulte"}` },
+  ];
+
+  return (
+    <div className="bg-[#F5EDE0] p-3 shadow-[0_30px_80px_-20px_rgba(42,40,38,0.35)]">
+      <div className="grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr_auto] divide-y md:divide-y-0 md:divide-x divide-[#E8D9C2]">
+        {fields.map((f) => (
+          <button key={f.key} onClick={() => setOpen(open === f.key ? null : f.key)}
+            className={`text-left px-6 py-4 transition-colors ${open === f.key ? "bg-[#EDE0CC]" : "hover:bg-[#EDE0CC]/60"}`}>
+            <div className="text-[10px] tracking-[0.2em] uppercase text-[#3A332C]/60 mb-1" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{f.label}</div>
+            <div className="text-[14px] text-[#3A332C]">{f.value}</div>
+          </button>
+        ))}
+        <button onClick={() => onSearch && onSearch({ guests, arrival, departure })} className="bg-[#3A332C] text-[#F5EDE0] px-8 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A06850] transition-colors duration-300 flex items-center justify-center gap-3">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4" stroke="currentColor" strokeWidth="1.2" /><line x1="9" y1="9" x2="12.5" y2="12.5" stroke="currentColor" strokeWidth="1.2" /></svg>
+          Rechercher
+        </button>
+      </div>
+
+      {(open === "arrival" || open === "departure") && (
+        <div className="border-t border-[#E8D9C2] p-6 mt-1">
+          <div className="flex items-center justify-between mb-5">
+            <span className="text-lg text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{monthLabel}</span>
+            <span className="text-[11px] tracking-wide uppercase text-[#A06850]">
+              Sélectionnez votre {open === "arrival" ? "arrivée" : "départ"}
+            </span>
+          </div>
+          <div className="grid grid-cols-7 gap-1 text-center">
+            {dayNames.map((d, i) => <div key={i} className="text-[10px] uppercase tracking-wider text-[#3A332C]/40 py-2">{d}</div>)}
+            {days.map((day, i) => (
+              <button key={i} disabled={!day || day < today.getDate()}
+                onClick={() => day && pickDate(day)}
+                className={`aspect-square text-[13px] transition-colors ${!day ? "" : day < today.getDate() ? "text-[#3A332C]/20" : "hover:bg-[#A06850] hover:text-white text-[#3A332C]"}`}>
+                {day || ""}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {open === "guests" && (
+        <div className="border-t border-[#E8D9C2] p-6 mt-1 flex items-center justify-between">
+          <div>
+            <div className="text-[14px] text-[#3A332C]">Adultes</div>
+            <div className="text-[11px] text-[#3A332C]/60">À partir de 13 ans</div>
+          </div>
+          <div className="flex items-center gap-4">
+            <button onClick={() => setGuests(Math.max(1, guests - 1))} className="w-8 h-8 border border-[#3A332C]/20 rounded-full hover:border-[#A06850] hover:text-[#A06850] transition-colors">−</button>
+            <span className="w-6 text-center">{guests}</span>
+            <button onClick={() => setGuests(Math.min(12, guests + 1))} className="w-8 h-8 border border-[#3A332C]/20 rounded-full hover:border-[#A06850] hover:text-[#A06850] transition-colors">+</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Hero({ onSearch, onCalendar }) {
+  return (
+    <section className="relative min-h-[100vh] flex flex-col">
+      <div className="absolute inset-0 overflow-hidden">
+        {/* Photo lavande en fond */}
+        <img
+          src="Lavance aix.jpeg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+          style={{ objectPosition: "center 35%" }}
+        />
+        {/* Overlay léger : assombrit juste le haut pour lire le texte, fondu vers la couleur crème en bas */}
+        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(10,5,20,0.50) 0%, rgba(20,10,30,0.20) 45%, rgba(245,237,224,1) 100%)" }} />
+      </div>
+
+      <div className="relative z-10 flex-1 flex flex-col">
+        <div className="flex-1 flex items-center">
+          <div className="max-w-[1480px] mx-auto w-full px-6 lg:px-12 pt-32">
+            <div className="max-w-3xl">
+              <div className="flex items-center gap-3 mb-8">
+                <span className="w-12 h-px bg-[#F5EDE0]/50" />
+                <span className="text-[11px] tracking-[0.3em] uppercase text-[#F5EDE0]/80" style={{ fontFamily: '"JetBrains Mono", monospace' }}>LOCATION DE BIEN IMMOBILIER · AIX-EN-PROVENCE</span>
+              </div>
+              <h1 className="text-[#F5EDE0] leading-[1.02] tracking-[-0.02em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(40px, 6vw, 72px)' }}>
+                Votre adresse de prestige<br />
+                <span style={{ fontStyle: 'italic', fontWeight: 300 }}>au cœur de l'élégance aixoise</span>
+              </h1>
+              <p className="mt-8 text-[#F5EDE0]/90 text-lg max-w-xl leading-relaxed">
+                Cinq appartements à louer en plein cœur d'Aix-en-Provence, pour un week-end,
+                quelques jours ou plus. Bien situés, bien équipés, accueillis par moi.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative z-20 max-w-[1380px] mx-auto w-full px-6 lg:px-12 pb-16">
+          <SearchForm onSearch={onSearch} onCalendar={onCalendar} />
+          <div className="mt-4 flex flex-wrap gap-x-8 gap-y-3 text-[#F5EDE0]/85 text-[12px] tracking-wide">
+            {["Sans frais de plateforme", "Réponse sous 24h", "Annulation flexible"].map((t) => (
+              <span key={t} className="flex items-center gap-2">
+                <span className="w-1 h-1 rounded-full bg-[#A06850]" />{t}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="absolute bottom-8 right-8 z-20 hidden lg:flex flex-col items-center gap-3 text-[#F5EDE0]/60">
+        <span className="text-[10px] tracking-[0.3em] uppercase rotate-90 origin-center mt-8" style={{ fontFamily: '"JetBrains Mono", monospace' }}>Découvrir</span>
+        <div className="w-px h-16 bg-[#F5EDE0]/30 relative overflow-hidden">
+          <div className="absolute top-0 w-full h-6 bg-[#F5EDE0]/80 animate-[scrolldown_2s_ease-in-out_infinite]" />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SECTIONS
+// ─────────────────────────────────────────────────────────────────────────────
+function SectionHeader({ eyebrow, title, lead, align = "left" }) {
+  return (
+    <div className={`max-w-3xl ${align === "center" ? "text-center mx-auto" : ""}`}>
+      <div className={`flex items-center gap-3 mb-6 ${align === "center" ? "justify-center" : ""}`}>
+        <span className="w-10 h-px bg-[#A06850]" />
+        <span className="text-[11px] tracking-[0.3em] uppercase text-[#A06850]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{eyebrow}</span>
+      </div>
+      <h2 className="text-[#3A332C] leading-[1.05] tracking-[-0.015em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(32px, 4.5vw, 60px)' }}>
+        {title}
+      </h2>
+      {lead && <p className="mt-6 text-[#3A332C]/70 text-lg leading-relaxed max-w-2xl">{lead}</p>}
+    </div>
+  );
+}
+
+function ApartmentCard({ apartment, onSelect }) {
+  const [hovered, setHovered] = useState(false);
+  const [fav, setFav] = useState(apartment.favorite);
+  const photos = apartment.images || [];
+
+  return (
+    <article className="group cursor-pointer"
+      onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
+      onClick={() => onSelect && onSelect(apartment)}>
+      <div className="relative" style={{ aspectRatio: "4/5" }}>
+        {/* Back-right photo */}
+        {photos[2] && (
+          <div className="absolute inset-0 overflow-hidden rounded-sm transition-all duration-500 ease-out"
+               style={{ transform: hovered ? 'translateX(26px) rotate(5deg)' : 'translateX(0) rotate(0deg)', zIndex: 1, transformOrigin: 'bottom center' }}>
+            <img src={imgUrl(photos[2], 720)} alt="" className="w-full h-full object-cover" loading="lazy" onError={imgFallback} />
+          </div>
+        )}
+        {/* Back-left photo */}
+        {photos[1] && (
+          <div className="absolute inset-0 overflow-hidden rounded-sm transition-all duration-500 ease-out"
+               style={{ transform: hovered ? 'translateX(-26px) rotate(-5deg)' : 'translateX(0) rotate(0deg)', zIndex: 2, transformOrigin: 'bottom center' }}>
+            <img src={imgUrl(photos[1], 720)} alt="" className="w-full h-full object-cover" loading="lazy" onError={imgFallback} />
+          </div>
+        )}
+        {/* Front photo */}
+        <div className="absolute inset-0 overflow-hidden transition-transform duration-700 ease-out"
+             style={{ transform: hovered ? 'scale(1.04)' : 'scale(1)', zIndex: 3 }}>
+          <img src={imgUrl(photos[0], 720)} alt={apartment.name} className="w-full h-full object-cover" loading="lazy" onError={imgFallback} />
+        </div>
+        {/* Badges & overlays — above all photos */}
+        {apartment.favorite && (
+          <div className="absolute top-5 left-5 bg-[#F5EDE0] px-3 py-1.5 flex items-center gap-2" style={{ zIndex: 10 }}>
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="#A06850"><path d="M5 9L1.5 5.5C0.5 4.5 0.5 3 1.5 2C2.5 1 4 1 5 2C6 1 7.5 1 8.5 2C9.5 3 9.5 4.5 8.5 5.5L5 9Z" /></svg>
+            <span className="text-[9px] tracking-[0.25em] uppercase text-[#3A332C]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>Coup de cœur</span>
+          </div>
+        )}
+        <button onClick={(e) => { e.stopPropagation(); setFav(!fav); }}
+          className="absolute top-5 right-5 w-9 h-9 bg-[#F5EDE0]/90 flex items-center justify-center hover:bg-[#F5EDE0] transition-colors" style={{ zIndex: 10 }} aria-label="Favoris">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill={fav ? "#A06850" : "none"} stroke={fav ? "#A06850" : "#3A332C"} strokeWidth="1.2">
+            <path d="M7 12L2.5 7.5C1 6 1 4 2.5 2.5C4 1 6 1 7 2.5C8 1 10 1 11.5 2.5C13 4 13 6 11.5 7.5L7 12Z" />
+          </svg>
+        </button>
+        {/* Photo count badge */}
+        <div className="absolute bottom-4 left-5 flex items-center gap-1.5" style={{ zIndex: 10, opacity: hovered ? 1 : 0, transition: 'opacity 0.3s' }}>
+          {photos.slice(0, Math.min(photos.length, 5)).map((_, i) => (
+            <span key={i} className={`block rounded-full transition-all duration-300 ${i === 0 ? 'w-4 h-1.5 bg-white' : 'w-1.5 h-1.5 bg-white/60'}`} />
+          ))}
+        </div>
+        <div className={`absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-500 ${hovered ? "opacity-100" : "opacity-0"}`} style={{ zIndex: 9 }}>
+          <div className="flex items-center justify-end text-[#F5EDE0] text-[11px] tracking-[0.2em] uppercase">
+            <span className="flex items-center gap-2">Voir <svg width="14" height="8" viewBox="0 0 14 8" fill="none"><path d="M0 4H13M13 4L9 0M13 4L9 8" stroke="currentColor" strokeWidth="1" /></svg></span>
+          </div>
+        </div>
+      </div>
+      <div className="pt-8">
+        <div className="flex items-baseline justify-between gap-4">
+          <div className="min-w-0">
+            <div className="text-[10px] tracking-[0.25em] uppercase text-[#A06850] mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{apartment.location}</div>
+            <h3 className="text-[24px] text-[#3A332C] leading-tight tracking-tight" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apartment.name}</h3>
+          </div>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="#3A332C"><path d="M5.5 0L7 3.5L11 4L8 6.5L9 10.5L5.5 8.5L2 10.5L3 6.5L0 4L4 3.5L5.5 0Z" /></svg>
+            <span className="text-[13px] text-[#3A332C]">{apartment.rating.toFixed(2)}</span>
+            <span className="text-[12px] text-[#3A332C]/50">({apartment.reviews})</span>
+          </div>
+        </div>
+        <div className="mt-4 pt-4 border-t border-[#E8D9C2] flex items-center justify-between">
+          <div className="flex items-center gap-5 text-[12px] text-[#3A332C]/70">
+            <span>{apartment.surface} m²</span>
+            <span className="w-1 h-1 rounded-full bg-[#3A332C]/20" />
+            <span>{apartment.bedrooms} ch.</span>
+            <span className="w-1 h-1 rounded-full bg-[#3A332C]/20" />
+            <span>{apartment.guests} pers.</span>
+          </div>
+          <div className="text-right">
+            <span className="text-[20px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apartment.price}€</span>
+            <span className="text-[11px] text-[#3A332C]/60 ml-1">/ nuit</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function Collection({ onSelect }) {
+  const [filter, setFilter] = useState("Tous");
+  const filters = ["Tous", "Familial (2-3 ch.)", "Coups de cœur"];
+  const filtered =
+    filter === "Coups de cœur" ? APARTMENTS.filter((a) => a.favorite) :
+    filter === "Familial (2-3 ch.)" ? APARTMENTS.filter((a) => a.bedrooms >= 2) :
+    APARTMENTS;
+
+  return (
+    <section id="collection" className="bg-[#F5EDE0] py-36 lg:py-48">
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-16">
+          <SectionHeader
+            eyebrow="Les appartements"
+            title={<>Nos cinq adresses,<br /><span style={{ fontStyle: 'italic', fontWeight: 300 }}>toutes en plein centre.</span></>}
+            lead="Mes cinq appartements sont situés dans le centre historique d'Aix, à quelques pas du Cours Mirabeau, des marchés et des places animées. Choisissez celui qui vous correspond." />
+          <div className="flex flex-wrap gap-2">
+            {filters.map((f) => (
+              <button key={f} onClick={() => setFilter(f)}
+                className={`px-4 py-2.5 text-[12px] tracking-wide border transition-all duration-300 ${filter === f ? "bg-[#3A332C] text-[#F5EDE0] border-[#3A332C]" : "bg-transparent text-[#3A332C]/70 border-[#E8D9C2] hover:border-[#3A332C] hover:text-[#3A332C]"}`}>
+                {f}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
+          {filtered.map((a) => <ApartmentCard key={a.id} apartment={a} onSelect={onSelect} />)}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Activities() {
+  const [active, setActive] = useState("Tout");
+  const filters = [
+    { label: "Tout", fn: () => true },
+    { label: "Restaurants", fn: (a) => a.type === "restaurant" },
+    { label: "À faire", fn: (a) => a.type === "activite" && a.category !== "Culture" && a.category !== "Nature" && a.category !== "Excursion" },
+    { label: "Culture", fn: (a) => a.category === "Culture" },
+    { label: "Nature & Excursions", fn: (a) => a.category === "Nature" || a.category === "Excursion" },
+  ];
+  const filtered = ACTIVITIES.filter(filters.find((f) => f.label === active)?.fn || (() => true));
+
+  const isRestaurant = (item) => item.type === "restaurant";
+
+  return (
+    <section id="a-voir" className="bg-[#EDE0CC] py-36 lg:py-48 overflow-hidden">
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16">
+          <div className="lg:col-span-7">
+            <SectionHeader eyebrow="À voir & à goûter"
+              title={<>Mes adresses à Aix,<br /><span style={{ fontStyle: 'italic', fontWeight: 300 }}>restaurants et coups de cœur.</span></>} />
+          </div>
+          <div className="lg:col-span-4 lg:col-start-9 flex items-end">
+            <p className="text-[#3A332C]/75 text-base leading-relaxed">
+              Les meilleures tables, les plus belles promenades et les incontournables que je recommande
+              à chacun de mes voyageurs — tout testé, tout approuvé.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-2 mb-12">
+          {filters.map((f) => (
+            <button key={f.label} onClick={() => setActive(f.label)}
+              className={`px-5 py-2.5 text-[12px] tracking-wide border transition-all duration-300 ${active === f.label ? "bg-[#3A332C] text-[#F5EDE0] border-[#3A332C]" : "bg-transparent text-[#3A332C]/70 border-[#3A332C]/15 hover:border-[#3A332C] hover:text-[#3A332C]"}`}>
+              {f.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+          {filtered.map((item) => (
+            <article key={item.id} className="group cursor-pointer">
+              <div className="relative overflow-hidden">
+                <div className="transition-transform duration-700 ease-out group-hover:scale-[1.04]" style={{ aspectRatio: "4/3" }}>
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                    onError={(e) => { e.target.style.display = "none"; e.target.parentNode.style.background = "#E8D9C2"; }}
+                  />
+                </div>
+                <div className="absolute top-4 left-4 bg-[#F5EDE0]/95 px-3 py-1.5 flex items-center gap-2">
+                  <span className="text-[9px] tracking-[0.25em] uppercase text-[#3A332C]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+                    {item.category}
+                  </span>
+                </div>
+                {isRestaurant(item) && (
+                  <div className="absolute top-4 right-4 bg-[#3A332C] px-2.5 py-1">
+                    <span className="text-[11px] text-[#F5EDE0]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{item.price}</span>
+                  </div>
+                )}
+                {item.price && !isRestaurant(item) && (
+                  <div className="absolute top-4 right-4 bg-[#A06850] px-2.5 py-1">
+                    <span className="text-[10px] text-white tracking-wide">{item.price}</span>
+                  </div>
+                )}
+              </div>
+
+              <div className="pt-5">
+                <h3 className="text-[22px] leading-tight text-[#3A332C] tracking-[-0.005em]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{item.title}</h3>
+                <p className="mt-3 text-[#3A332C]/70 text-[14px] leading-relaxed">{item.text}</p>
+
+                <div className="mt-4 pt-4 border-t border-[#3A332C]/10 flex items-center gap-4 text-[11px] text-[#3A332C]/60">
+                  <span className="flex items-center gap-1.5">
+                    <svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" strokeWidth="1"><circle cx="5.5" cy="5.5" r="4.5"/><path d="M5.5 2.5V5.5L7.5 7"/></svg>
+                    {item.schedule || item.duration}
+                  </span>
+                  <span className="w-px h-3 bg-[#3A332C]/20" />
+                  <span className="flex items-center gap-1.5">
+                    <svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" strokeWidth="1"><path d="M5.5 10C5.5 10 9 6.5 9 4C9 2 7.5 0.5 5.5 0.5C3.5 0.5 2 2 2 4C2 6.5 5.5 10 5.5 10Z"/><circle cx="5.5" cy="4" r="1.2"/></svg>
+                    {item.distance}
+                  </span>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ReviewCard({ review }) {
+  return (
+    <div className="p-6 bg-[#F5EDE0] rounded-none border border-[#E8D9C2] max-w-xs w-full">
+      <div className="text-[#A06850] text-[13px] mb-3 tracking-wide">{review.note}</div>
+      <p className="text-[#3A332C]/85 text-[13px] leading-relaxed mb-4">"{review.text}"</p>
+      <div className="border-t border-[#E8D9C2] pt-3">
+        <div className="text-[13px] font-medium text-[#3A332C]">{review.name}</div>
+        <div className="text-[11px] text-[#3A332C]/50 mt-0.5">{review.origin} · {review.apt}</div>
+      </div>
+    </div>
+  );
+}
+
+function ReviewColumn({ reviews, duration = 20, className = "" }) {
+  return (
+    <div className={`overflow-hidden ${className}`} style={{ maxHeight: '700px' }}>
+      <div style={{ animation: `scrollUp ${duration}s linear infinite` }}>
+        {[...reviews, ...reviews].map((r, i) => (
+          <div key={i} className="mb-5">
+            <ReviewCard review={r} />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Testimonials() {
+  const col1 = REVIEWS.slice(0, 7);
+  const col2 = REVIEWS.slice(7, 15);
+  const col3 = REVIEWS.slice(15, 22);
+
+  return (
+    <section id="testimonials" className="bg-[#3A332C] py-36 lg:py-48 overflow-hidden">
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12">
+        <div className="text-center mb-16">
+          <div className="flex items-center justify-center gap-3 mb-6">
+            <span className="w-10 h-px bg-[#A06850]" />
+            <span className="text-[11px] tracking-[0.3em] uppercase text-[#A06850]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>Témoignages</span>
+            <span className="w-10 h-px bg-[#A06850]" />
+          </div>
+          <h2 className="text-[#F5EDE0] leading-[1.05] tracking-[-0.015em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(32px, 4.5vw, 60px)' }}>
+            Ce que disent<br /><span style={{ fontStyle: 'italic', fontWeight: 300 }}>nos voyageurs.</span>
+          </h2>
+          <div className="mt-8 flex items-center justify-center gap-10 text-[#F5EDE0]">
+            <div className="text-center">
+              <div className="text-4xl" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>4.76</div>
+              <div className="text-[10px] tracking-[0.2em] uppercase text-[#F5EDE0]/50 mt-1">Note moyenne</div>
+            </div>
+            <div className="w-px h-10 bg-[#F5EDE0]/15" />
+            <div className="text-center">
+              <div className="text-4xl" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>698</div>
+              <div className="text-[10px] tracking-[0.2em] uppercase text-[#F5EDE0]/50 mt-1">Avis vérifiés</div>
+            </div>
+            <div className="w-px h-10 bg-[#F5EDE0]/15" />
+            <div className="text-center">
+              <div className="text-4xl" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>5</div>
+              <div className="text-[10px] tracking-[0.2em] uppercase text-[#F5EDE0]/50 mt-1">Appartements</div>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex justify-center gap-5" style={{ maskImage: 'linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)', WebkitMaskImage: 'linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)' }}>
+          <ReviewColumn reviews={col1} duration={22} />
+          <ReviewColumn reviews={col2} duration={18} className="hidden md:block" />
+          <ReviewColumn reviews={col3} duration={25} className="hidden lg:block" />
+        </div>
+
+        <div className="mt-16 grid grid-cols-3 gap-6 pt-10 border-t border-[#F5EDE0]/10 max-w-lg mx-auto">
+          {[{ label: "Airbnb", value: "Superhost" }, { label: "Booking.com", value: "9.7 / 10" }, { label: "Tripadvisor", value: "Travellers' Choice" }].map((b) => (
+            <div key={b.label} className="text-center">
+              <div className="text-[10px] tracking-[0.25em] uppercase text-[#F5EDE0]/50 mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{b.label}</div>
+              <div className="text-[18px] text-[#F5EDE0]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{b.value}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AvailabilityCalendar({ onClose }) {
+  const monthNames = ["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+  const [monthOffset, setMonthOffset] = useState(0);
+  const today = new Date(2026, 4, 5);
+  const current = new Date(today.getFullYear(), today.getMonth() + monthOffset, 1);
+  const month = current.getMonth();
+  const year = current.getFullYear();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const startDay = (new Date(year, month, 1).getDay() + 6) % 7;
+  const days = [...Array(startDay).fill(null), ...Array.from({ length: daysInMonth }, (_, i) => i + 1)];
+
+  const booked = {
+    1: [[5,10],[18,22]],
+    2: [[3,7],[25,30]],
+    3: [[12,15]],
+    4: [[1,5],[20,25]],
+    5: [[8,14],[27,30]],
+  };
+
+  const isBooked = (aptId, day) => {
+    if (!day) return false;
+    return (booked[aptId] || []).some(([s, e]) => day >= s && day <= e);
+  };
+
+  return (
+    <div className="fixed inset-0 z-50 bg-[#3A332C]/70 backdrop-blur-sm flex items-center justify-center p-4 animate-[fadeIn_0.3s_ease]" onClick={onClose}>
+      <div className="bg-[#F5EDE0] w-full max-w-[900px] overflow-y-auto max-h-[90vh]" onClick={e => e.stopPropagation()}>
+        <div className="sticky top-0 bg-[#F5EDE0]/95 backdrop-blur-md border-b border-[#E8D9C2] px-8 py-5 flex items-center justify-between z-10">
+          <div className="flex items-center gap-4">
+            <button onClick={onClose} className="text-2xl leading-none text-[#3A332C] hover:text-[#A06850]">×</button>
+            <h2 className="text-[20px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Disponibilités</h2>
+          </div>
+          <div className="flex items-center gap-3">
+            <button onClick={() => setMonthOffset(Math.max(-1, monthOffset - 1))} className="w-8 h-8 border border-[#E8D9C2] flex items-center justify-center hover:border-[#A06850] transition-colors">‹</button>
+            <span className="text-[13px] text-[#3A332C] w-36 text-center">{monthNames[month]} {year}</span>
+            <button onClick={() => setMonthOffset(Math.min(5, monthOffset + 1))} className="w-8 h-8 border border-[#E8D9C2] flex items-center justify-center hover:border-[#A06850] transition-colors">›</button>
+          </div>
+        </div>
+
+        <div className="p-8">
+          <div className="flex items-center gap-4 mb-6 text-[11px]">
+            <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-full bg-green-400 inline-block" />Disponible</span>
+            <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-full bg-red-300 inline-block" />Réservé</span>
+          </div>
+
+          {APARTMENTS.map((apt) => (
+            <div key={apt.id} className="mb-8">
+              <div className="flex items-center justify-between mb-3">
+                <div>
+                  <span className="text-[14px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apt.name}</span>
+                  <span className="ml-3 text-[11px] text-[#3A332C]/50">{apt.surface}m² · {apt.guests} pers. max</span>
+                </div>
+                <a href={apt.airbnbUrl} target="_blank" rel="noopener noreferrer"
+                   className="text-[11px] tracking-wide text-[#A06850] hover:underline flex items-center gap-1">
+                  Réserver sur Airbnb
+                  <svg width="8" height="8" viewBox="0 0 10 10" fill="none"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2"/></svg>
+                </a>
+              </div>
+              <div className="grid grid-cols-7 gap-1">
+                {["L","M","M","J","V","S","D"].map((d, i) => (
+                  <div key={i} className="text-[9px] uppercase tracking-wider text-[#3A332C]/40 text-center py-1">{d}</div>
+                ))}
+                {days.map((day, i) => (
+                  <div key={i} className={`aspect-square flex items-center justify-center text-[11px] rounded-sm transition-colors ${
+                    !day ? "" :
+                    isBooked(apt.id, day) ? "bg-red-100 text-red-400" :
+                    "bg-green-50 text-green-700"
+                  }`}>
+                    {day || ""}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ApartmentsPage({ onSelect, onBack, searchFilters, onCalendar }) {
+  const [filter, setFilter] = useState("Tous");
+  const filters = ["Tous", "Coups de cœur", "Familial (2-3 ch.)"];
+  const baseFiltered =
+    filter === "Coups de cœur" ? APARTMENTS.filter((a) => a.favorite) :
+    filter === "Familial (2-3 ch.)" ? APARTMENTS.filter((a) => a.bedrooms >= 2) :
+    APARTMENTS;
+  const filtered = searchFilters
+    ? baseFiltered.filter((a) => a.guests >= (searchFilters.guests || 1))
+    : baseFiltered;
+
+  useEffect(() => { window.scrollTo(0, 0); }, []);
+
+  return (
+    <div className="min-h-screen bg-[#F5EDE0]">
+      {/* Page header */}
+      <div className="bg-[#3A332C] pt-32 pb-20 px-6 lg:px-12">
+        <div className="max-w-[1480px] mx-auto">
+          <button onClick={onBack} className="flex items-center gap-2 text-[#F5EDE0]/60 hover:text-[#F5EDE0] transition-colors text-[12px] tracking-wide mb-8">
+            <svg width="14" height="8" viewBox="0 0 14 8" fill="none"><path d="M14 4H1M1 4L5 0M1 4L5 8" stroke="currentColor" strokeWidth="1" /></svg>
+            Retour
+          </button>
+          <div className="flex items-center gap-3 mb-5">
+            <span className="w-10 h-px bg-[#A06850]" />
+            <span className="text-[11px] tracking-[0.3em] uppercase text-[#A06850]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>5 adresses · Centre historique</span>
+          </div>
+          <h1 className="text-[#F5EDE0] leading-[1.02] tracking-[-0.02em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(36px, 5vw, 64px)' }}>
+            Nos appartements,<br /><span style={{ fontStyle: 'italic', fontWeight: 300 }}>tous en plein cœur d'Aix.</span>
+          </h1>
+        </div>
+      </div>
+
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12 py-16">
+        {/* Filters + calendar */}
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-14">
+          <div className="flex flex-wrap gap-2">
+            {filters.map((f) => (
+              <button key={f} onClick={() => setFilter(f)}
+                className={`px-4 py-2.5 text-[12px] tracking-wide border transition-all ${filter === f ? "bg-[#3A332C] text-[#F5EDE0] border-[#3A332C]" : "bg-transparent text-[#3A332C]/70 border-[#E8D9C2] hover:border-[#3A332C] hover:text-[#3A332C]"}`}>
+                {f}
+              </button>
+            ))}
+          </div>
+          <button onClick={onCalendar}
+            className="flex items-center gap-2 px-5 py-2.5 border border-[#A06850] text-[#A06850] text-[12px] tracking-wide hover:bg-[#A06850] hover:text-white transition-colors">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><rect x="1" y="2" width="10" height="9" rx="1"/><path d="M8 1V3M4 1V3M1 5H11"/></svg>
+            Voir les disponibilités
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
+          {filtered.map((a) => <ApartmentCard key={a.id} apartment={a} onSelect={onSelect} />)}
+        </div>
+      </div>
+
+    </div>
+  );
+}
+
+function ImageLightbox({ photos, initialIdx, onClose }) {
+  const [idx, setIdx] = useState(initialIdx);
+  const prev = () => setIdx(i => (i - 1 + photos.length) % photos.length);
+  const next = () => setIdx(i => (i + 1) % photos.length);
+
+  useEffect(() => {
+    document.body.style.overflow = "hidden";
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose();
+      if (e.key === 'ArrowRight') next();
+      if (e.key === 'ArrowLeft') prev();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => { document.body.style.overflow = ""; window.removeEventListener('keydown', onKey); };
+  }, [idx]);
+
+  return (
+    <div className="fixed inset-0 z-[200] bg-black/97 flex items-center justify-center" onClick={onClose}>
+      <button onClick={onClose}
+        className="absolute top-5 right-5 w-11 h-11 bg-white/10 text-white text-2xl flex items-center justify-center hover:bg-white/25 transition-colors z-10">×</button>
+      <button onClick={(e) => { e.stopPropagation(); prev(); }}
+        className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 text-white text-3xl flex items-center justify-center hover:bg-white/25 transition-colors">‹</button>
+      <img src={photos[idx]} alt="" className="max-h-screen max-w-[90vw] w-auto h-auto object-contain select-none"
+        style={{ imageRendering: 'high-quality' }} onClick={e => e.stopPropagation()} onError={imgFallback} />
+      <button onClick={(e) => { e.stopPropagation(); next(); }}
+        className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 text-white text-3xl flex items-center justify-center hover:bg-white/25 transition-colors">›</button>
+      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 text-white/60 text-[12px]" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+        {idx + 1} / {photos.length}
+      </div>
+      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex gap-1.5 max-w-[80vw] flex-wrap justify-center">
+        {photos.map((_, i) => (
+          <button key={i} onClick={(e) => { e.stopPropagation(); setIdx(i); }}
+            className={`h-1 rounded-full transition-all ${i === idx ? "bg-white w-6" : "w-3 bg-white/30 hover:bg-white/60"}`} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function DirectBookingModal({ apartment, onClose }) {
+  const [form, setForm] = useState({ name: '', email: '', phone: '', arrival: '', departure: '', guests: 1, message: '' });
+  const [sent, setSent] = useState(false);
+
+  useEffect(() => {
+    document.body.style.overflow = "hidden";
+    return () => { document.body.style.overflow = ""; };
+  }, []);
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const body = `Nom : ${form.name}%0ATéléphone : ${form.phone}%0AArrivée : ${form.arrival}%0ADépart : ${form.departure}%0AVoyageurs : ${form.guests}%0AMessage : ${form.message}`;
+    window.location.href = `mailto:contact@lifemomentcompany.fr?subject=Demande de réservation — ${apartment.name}&body=${body}`;
+    setSent(true);
+  };
+
+  return (
+    <div className="fixed inset-0 z-[150] flex items-center justify-center p-4" onClick={onClose}>
+      <div className="absolute inset-0 bg-[#3A332C]/60 backdrop-blur-sm" />
+      <div className="relative w-full max-w-lg bg-[#F5EDE0] overflow-y-auto max-h-[90vh]" onClick={e => e.stopPropagation()}>
+        <div className="sticky top-0 bg-[#F5EDE0] border-b border-[#E8D9C2] px-8 py-5 flex items-center justify-between">
+          <h2 className="text-[20px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Réserver en direct</h2>
+          <button onClick={onClose} className="text-2xl text-[#3A332C] hover:text-[#A06850] transition-colors">×</button>
+        </div>
+        <div className="px-8 py-6">
+          {sent ? (
+            <div className="text-center py-8">
+              <div className="text-[40px] mb-4 text-[#A06850]">✓</div>
+              <p className="text-[16px] text-[#3A332C] mb-2">Votre demande a été envoyée !</p>
+              <p className="text-[13px] text-[#3A332C]/60">Je reviens vers vous sous 24h pour confirmer la disponibilité et les détails.</p>
+              <button onClick={onClose} className="mt-6 bg-[#3A332C] text-[#F5EDE0] px-6 py-3 text-[12px] tracking-[0.15em] uppercase hover:bg-[#A06850] transition-colors">Fermer</button>
+            </div>
+          ) : (
+            <>
+              <div className="flex items-center gap-3 p-4 bg-[#EDE0CC] mb-6">
+                <img src={apartment.images[0]} alt="" className="w-14 h-14 object-cover shrink-0" onError={imgFallback} />
+                <div>
+                  <div className="text-[13px] text-[#3A332C] font-medium">{apartment.name}</div>
+                  <div className="text-[12px] text-[#3A332C]/60">{apartment.price}€ / nuit · {apartment.guests} pers. max</div>
+                </div>
+              </div>
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>NOM COMPLET *</label>
+                    <input type="text" required value={form.name} onChange={e => setForm({...form, name: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" />
+                  </div>
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>TÉLÉPHONE *</label>
+                    <input type="tel" required value={form.phone} onChange={e => setForm({...form, phone: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" />
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>EMAIL *</label>
+                  <input type="email" required value={form.email} onChange={e => setForm({...form, email: e.target.value})}
+                    className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" />
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>ARRIVÉE *</label>
+                    <input type="date" required value={form.arrival} onChange={e => setForm({...form, arrival: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" />
+                  </div>
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>DÉPART *</label>
+                    <input type="date" required value={form.departure} onChange={e => setForm({...form, departure: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" />
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>VOYAGEURS</label>
+                  <div className="flex items-center gap-4 border border-[#E8D9C2] px-3 py-2.5">
+                    <button type="button" onClick={() => setForm({...form, guests: Math.max(1, form.guests - 1)})} className="w-7 h-7 border border-[#3A332C]/20 flex items-center justify-center hover:border-[#A06850] hover:text-[#A06850] transition-colors">−</button>
+                    <span className="text-[14px] text-[#3A332C] flex-1 text-center">{form.guests} personne{form.guests > 1 ? 's' : ''}</span>
+                    <button type="button" onClick={() => setForm({...form, guests: Math.min(apartment.guests, form.guests + 1)})} className="w-7 h-7 border border-[#3A332C]/20 flex items-center justify-center hover:border-[#A06850] hover:text-[#A06850] transition-colors">+</button>
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>MESSAGE (optionnel)</label>
+                  <textarea value={form.message} onChange={e => setForm({...form, message: e.target.value})}
+                    rows={3} className="w-full bg-transparent border border-[#E8D9C2] px-3 py-2.5 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C] resize-none"
+                    placeholder="Questions, demandes particulières…" />
+                </div>
+                <button type="submit" className="w-full bg-[#3A332C] text-[#F5EDE0] px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A06850] transition-colors">
+                  Envoyer ma demande
+                </button>
+                <p className="text-[11px] text-[#3A332C]/50 text-center">Réponse sous 24h · Aucun paiement maintenant</p>
+              </form>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ApartmentDetailPage({ apartment, onBack, onCalendar }) {
+  const [photoIdx, setPhotoIdx] = useState(0);
+  const [lightboxIdx, setLightboxIdx] = useState(null);
+  const [bookingOpen, setBookingOpen] = useState(false);
+  const [reviewForm, setReviewForm] = useState({ name: '', origin: '', text: '', note: 5 });
+  const [submitted, setSubmitted] = useState(false);
+  const photos = apartment.images || [];
+  const aptReviews = REVIEWS.filter(r => r.apt === apartment.name);
+  const doubledReviews = aptReviews.length > 0 ? [...aptReviews, ...aptReviews] : [];
+
+  useEffect(() => { window.scrollTo(0, 0); document.body.style.overflow = ""; }, []);
+
+  const amenityIcons = {
+    "Wi-Fi fibre": "📶", "Climatisation": "❄️", "Parking privé": "🅿️", "Parking": "🅿️",
+    "Cuisine équipée": "🍳", "Lave-linge": "🫧", "TV écran plat": "📺", "TV": "📺",
+    "Draps & serviettes": "🛏️", "Café & thé": "☕", "Vue panoramique": "🌅",
+    "Machine Nespresso": "☕", "Coffre-fort": "🔒", "Produits d'accueil": "🧴",
+  };
+
+  return (
+    <div className="min-h-screen bg-[#F5EDE0]">
+      {/* Sticky top bar */}
+      <div className="sticky top-0 z-20 bg-[#F5EDE0]/95 backdrop-blur-md border-b border-[#E8D9C2] px-6 lg:px-12 py-4 flex items-center justify-between">
+        <button onClick={onBack} className="flex items-center gap-2 text-[#3A332C]/60 hover:text-[#3A332C] transition-colors text-[12px] tracking-wide">
+          <svg width="14" height="8" viewBox="0 0 14 8" fill="none"><path d="M14 4H1M1 4L5 0M1 4L5 8" stroke="currentColor" strokeWidth="1" /></svg>
+          Retour
+        </button>
+        <a href={apartment.airbnbUrl} target="_blank" rel="noopener noreferrer"
+          className="text-[11px] tracking-wide text-[#3A332C]/60 hover:text-[#A06850] flex items-center gap-1.5 transition-colors">
+          Voir sur Airbnb
+          <svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2" /></svg>
+        </a>
+      </div>
+
+      {/* Hero photo — click to open lightbox */}
+      <div className="relative bg-[#3A332C] overflow-hidden cursor-zoom-in" style={{ height: '65vh', minHeight: 400 }}
+        onClick={() => setLightboxIdx(photoIdx)}>
+        <img key={photoIdx} src={photos[photoIdx]} alt={`${apartment.name} — photo ${photoIdx + 1}`}
+          className="w-full h-full object-cover" style={{ animation: "fadeIn 0.3s ease" }} onError={imgFallback} />
+        {photos.length > 1 && (
+          <>
+            <button onClick={(e) => { e.stopPropagation(); setPhotoIdx((photoIdx - 1 + photos.length) % photos.length); }}
+              className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-black/40 text-white flex items-center justify-center hover:bg-black/60 transition-colors text-2xl">‹</button>
+            <button onClick={(e) => { e.stopPropagation(); setPhotoIdx((photoIdx + 1) % photos.length); }}
+              className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-black/40 text-white flex items-center justify-center hover:bg-black/60 transition-colors text-2xl">›</button>
+            <div className="absolute bottom-4 right-4 bg-black/50 text-white text-[11px] px-3 py-1.5 flex items-center gap-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.2"><circle cx="5" cy="5" r="4"/><path d="M8 8L11 11"/><path d="M7 5H3M5 3V7"/></svg>
+              {photoIdx + 1} / {photos.length}
+            </div>
+          </>
+        )}
+      </div>
+
+      {/* Thumbnail strip — click thumbnail opens lightbox */}
+      {photos.length > 1 && (
+        <div className="flex gap-2 px-6 lg:px-12 py-3 overflow-x-auto bg-[#EDE0CC]/60">
+          {photos.map((img, i) => (
+            <button key={i} onClick={() => { setPhotoIdx(i); setLightboxIdx(i); }}
+              className={`flex-shrink-0 w-20 h-16 overflow-hidden transition-all ${i === photoIdx ? "ring-2 ring-[#A06850]" : "opacity-50 hover:opacity-90"}`}>
+              <img src={img} alt="" className="w-full h-full object-cover" onError={imgFallback} />
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="max-w-[1280px] mx-auto px-6 lg:px-12 py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-16">
+
+          {/* Left column */}
+          <div>
+            <div className="text-[10px] tracking-[0.25em] uppercase text-[#A06850] mb-3" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{apartment.location}</div>
+            <h1 className="leading-tight mb-3 text-[#3A332C] tracking-[-0.02em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(36px, 5vw, 56px)' }}>{apartment.name}</h1>
+            <div className="flex flex-wrap items-center gap-4 text-[13px] text-[#3A332C]/60 mb-8">
+              <span className="flex items-center gap-1.5">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="#A06850"><path d="M6 0L7.5 4L12 4.5L8.5 7.5L9.5 12L6 9.5L2.5 12L3.5 7.5L0 4.5L4.5 4L6 0Z" /></svg>
+                {apartment.rating} · {apartment.reviews} avis
+              </span>
+              <span>{apartment.surface} m²</span>
+              <span>{apartment.bedrooms} chambre{apartment.bedrooms > 1 ? 's' : ''}</span>
+              <span>jusqu'à {apartment.guests} voyageurs</span>
+            </div>
+            <div className="h-px bg-[#E8D9C2] mb-8" />
+
+            <div className="mb-10">
+              <RichDescription text={apartment.descriptionRich || apartment.description} />
+            </div>
+            <div className="h-px bg-[#E8D9C2] mb-8" />
+
+            <h2 className="text-[22px] text-[#3A332C] mb-6" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Équipements</h2>
+            <div className="grid grid-cols-2 gap-4 mb-10">
+              {(apartment.amenities || []).map((a) => (
+                <div key={a} className="flex items-center gap-3 text-[14px] text-[#3A332C]/80">
+                  <span className="text-[18px]">{amenityIcons[a] || "✓"}</span>
+                  <span>{a}</span>
+                </div>
+              ))}
+            </div>
+            <div className="h-px bg-[#E8D9C2] mb-8" />
+
+            <h2 className="text-[22px] text-[#3A332C] mb-6" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Infos pratiques</h2>
+            <div className="grid grid-cols-2 gap-4 mb-10">
+              <div className="p-5 bg-[#EDE0CC]">
+                <div className="text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>ARRIVÉE</div>
+                <div className="text-[15px] text-[#3A332C]">À partir de {apartment.checkin}</div>
+              </div>
+              <div className="p-5 bg-[#EDE0CC]">
+                <div className="text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-1.5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>DÉPART</div>
+                <div className="text-[15px] text-[#3A332C]">Avant {apartment.checkout}</div>
+              </div>
+            </div>
+            <div className="h-px bg-[#E8D9C2] mb-8" />
+
+            {/* Reviews */}
+            <div className="flex items-baseline gap-4 mb-8">
+              <h2 className="text-[22px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Avis voyageurs</h2>
+              <span className="text-[12px] text-[#3A332C]/50" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{apartment.rating} · {apartment.reviews} avis</span>
+            </div>
+            {aptReviews.length > 0 ? (
+              <div className="relative overflow-hidden mb-10" style={{ height: 480 }}>
+                <div className="flex flex-col gap-4"
+                  style={{ animation: `scrollUp ${aptReviews.length * 9}s linear infinite`, willChange: 'transform' }}>
+                  {doubledReviews.map((r, i) => (
+                    <div key={i} className="p-5 bg-[#EDE0CC] shrink-0">
+                      <div className="flex items-center gap-3 mb-2">
+                        <div className="w-9 h-9 rounded-full bg-[#3A332C] flex items-center justify-center text-[#F5EDE0] text-[13px] font-medium shrink-0">{r.name.charAt(0)}</div>
+                        <div>
+                          <div className="text-[12px] text-[#3A332C] font-medium">{r.name} <span className="text-[#3A332C]/40 font-normal">· {r.origin}</span></div>
+                          <div className="text-[10px] text-[#3A332C]/40" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{r.date}</div>
+                        </div>
+                        <div className="ml-auto text-[12px] text-[#A06850] shrink-0">{r.note}</div>
+                      </div>
+                      <p className="text-[12px] text-[#3A332C]/70 leading-relaxed">{r.text}</p>
+                    </div>
+                  ))}
+                </div>
+                <div className="absolute bottom-0 left-0 right-0 h-20 pointer-events-none" style={{ background: 'linear-gradient(transparent, #F5EDE0)' }} />
+              </div>
+            ) : (
+              <p className="text-[14px] text-[#3A332C]/50 mb-10">Soyez le premier à laisser un avis.</p>
+            )}
+            <div className="h-px bg-[#E8D9C2] mb-8" />
+
+            {/* Write a review */}
+            <h2 className="text-[22px] text-[#3A332C] mb-6" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Laisser un avis</h2>
+            {submitted ? (
+              <div className="p-8 bg-[#EDE0CC] text-center">
+                <div className="text-[28px] mb-3 text-[#A06850]">✓</div>
+                <p className="text-[15px] text-[#3A332C]">Merci pour votre avis — il sera publié après modération.</p>
+              </div>
+            ) : (
+              <form onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }} className="space-y-5">
+                <div className="grid grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>PRÉNOM</label>
+                    <input type="text" required value={reviewForm.name} onChange={e => setReviewForm({...reviewForm, name: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-4 py-3 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" placeholder="Sophie" />
+                  </div>
+                  <div>
+                    <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>VILLE / PAYS</label>
+                    <input type="text" value={reviewForm.origin} onChange={e => setReviewForm({...reviewForm, origin: e.target.value})}
+                      className="w-full bg-transparent border border-[#E8D9C2] px-4 py-3 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C]" placeholder="Paris, France" />
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>NOTE</label>
+                  <div className="flex gap-2">
+                    {[1,2,3,4,5].map(n => (
+                      <button key={n} type="button" onClick={() => setReviewForm({...reviewForm, note: n})}
+                        className={`text-[28px] transition-colors leading-none ${n <= reviewForm.note ? 'text-[#A06850]' : 'text-[#E8D9C2]'}`}>★</button>
+                    ))}
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-[10px] tracking-[0.2em] text-[#3A332C]/50 mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>VOTRE AVIS</label>
+                  <textarea required value={reviewForm.text} onChange={e => setReviewForm({...reviewForm, text: e.target.value})}
+                    rows={4} className="w-full bg-transparent border border-[#E8D9C2] px-4 py-3 text-[14px] text-[#3A332C] focus:outline-none focus:border-[#3A332C] resize-none" placeholder="Partagez votre expérience…" />
+                </div>
+                <button type="submit"
+                  className="w-full bg-[#3A332C] text-[#F5EDE0] px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A06850] transition-colors">
+                  Envoyer mon avis
+                </button>
+              </form>
+            )}
+          </div>
+
+          {/* Right column — sticky booking card */}
+          <div>
+            <div className="sticky top-24 p-8 bg-[#EDE0CC] border border-[#E8D9C2]">
+              <div className="flex items-baseline gap-2 mb-2">
+                <span className="text-[32px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apartment.price}€</span>
+                <span className="text-[13px] text-[#3A332C]/50">/ nuit</span>
+              </div>
+              <div className="flex items-center gap-1.5 mb-8 text-[13px] text-[#3A332C]/60">
+                <svg width="11" height="11" viewBox="0 0 12 12" fill="#A06850"><path d="M6 0L7.5 4L12 4.5L8.5 7.5L9.5 12L6 9.5L2.5 12L3.5 7.5L0 4.5L4.5 4L6 0Z" /></svg>
+                {apartment.rating} · {apartment.reviews} avis
+              </div>
+              <div className="flex flex-col gap-3">
+                <button onClick={() => setBookingOpen(true)}
+                  className="w-full bg-[#A06850] text-[#F5EDE0] px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#3A332C] transition-colors flex items-center justify-between group">
+                  <span>Réserver en direct</span>
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none" className="transition-transform group-hover:translate-x-0.5"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2" /></svg>
+                </button>
+                <a href={apartment.airbnbUrl} target="_blank" rel="noopener noreferrer"
+                  className="w-full border border-[#3A332C]/30 text-[#3A332C]/80 px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#3A332C]/10 transition-colors flex items-center justify-between group">
+                  <span>Voir sur Airbnb</span>
+                  <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2" /></svg>
+                </a>
+                <button onClick={onCalendar}
+                  className="w-full border border-[#A06850] text-[#A06850] px-6 py-3 text-[12px] tracking-[0.15em] uppercase hover:bg-[#A06850] hover:text-white transition-colors flex items-center justify-center gap-2">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><rect x="1" y="2" width="10" height="9" rx="1"/><path d="M8 1V3M4 1V3M1 5H11"/></svg>
+                  Voir les disponibilités
+                </button>
+              </div>
+              <p className="mt-3 text-[10px] text-[#3A332C]/45 text-center">Réservation directe = sans frais de plateforme</p>
+              <div className="mt-6 pt-5 border-t border-[#E8D9C2] text-[11px] text-[#3A332C]/50 space-y-2">
+                <div className="flex justify-between"><span>Arrivée</span><span>À partir de {apartment.checkin}</span></div>
+                <div className="flex justify-between"><span>Départ</span><span>Avant {apartment.checkout}</span></div>
+                <div className="flex justify-between"><span>Voyageurs max</span><span>{apartment.guests} pers.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {lightboxIdx !== null && <ImageLightbox photos={photos} initialIdx={lightboxIdx} onClose={() => setLightboxIdx(null)} />}
+      {bookingOpen && <DirectBookingModal apartment={apartment} onClose={() => setBookingOpen(false)} />}
+    </div>
+  );
+}
+
+function BookingStrip({ onReserve }) {
+  return (
+    <section className="bg-[#F5EDE0] py-24">
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7">
+            <h2 className="leading-[1.05] text-[#3A332C] tracking-[-0.015em]" style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: 'clamp(32px, 4.5vw, 56px)' }}>
+              Réservez en direct,<br /><span style={{ fontStyle: 'italic', fontWeight: 300 }}>sans frais de plateforme.</span>
+            </h2>
+            <p className="mt-6 text-[#3A332C]/70 text-base leading-relaxed max-w-xl">
+              En réservant directement avec moi via le site, vous économisez les frais Airbnb
+              et on échange directement — flexibilité, réactivité, tarif net.
+            </p>
+          </div>
+          <div className="lg:col-span-5 flex flex-col gap-4">
+            <button onClick={onReserve}
+              className="group bg-[#A06850] text-[#F5EDE0] px-8 py-5 flex items-center justify-between hover:bg-[#3A332C] transition-colors duration-300">
+              <span className="text-xl" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Réserver en direct</span>
+              <span className="flex items-center gap-3 text-[11px] tracking-[0.2em] uppercase">
+                Choisir
+                <svg width="20" height="8" viewBox="0 0 20 8" fill="none" className="transition-transform group-hover:translate-x-1"><path d="M0 4H19M19 4L15 0M19 4L15 8" stroke="currentColor" strokeWidth="1" /></svg>
+              </span>
+            </button>
+            <a href={APARTMENTS[0].airbnbUrl} target="_blank" rel="noopener noreferrer"
+              className="border border-[#E8D9C2] px-4 py-4 text-[12px] tracking-wide text-[#3A332C] hover:bg-[#E8D9C2] hover:border-[#3A332C] transition-colors flex items-center justify-between">
+              Voir sur Airbnb <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  const cols = [
+    { title: "Life Moment", links: ["À propos", "Mes appartements", "Avis", "Contact"] },
+    { title: "Séjour", links: ["Réserver", "Activités à Aix", "Comment venir", "FAQ"] },
+    { title: "Légal", links: ["Mentions légales", "CGV", "Confidentialité", "Cookies"] }
+  ];
+  return (
+    <footer id="contact" className="bg-[#2A2520] text-[#F5EDE0] pt-20 pb-10">
+      <div className="max-w-[1480px] mx-auto px-6 lg:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-[#F5EDE0]/10">
+          <div className="lg:col-span-4">
+            <div className="mb-6">
+              <span className="text-[24px]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>LifeMoment<span style={{ fontStyle: 'italic', fontWeight: 300 }}>Company</span></span>
+            </div>
+            <p className="text-[#F5EDE0]/65 leading-relaxed max-w-sm">
+              Cinq appartements en sous-location courte durée, en plein cœur d'Aix-en-Provence.
+              Bien situés, bien équipés, accueillis par moi.
+            </p>
+            <div className="mt-8 flex items-center gap-4">
+              {["IG","FB","PI","IN"].map((s) => (
+                <a key={s} href="#" className="w-10 h-10 border border-[#F5EDE0]/20 flex items-center justify-center text-[10px] tracking-wider hover:bg-[#A06850] hover:border-[#A06850] transition-colors" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{s}</a>
+              ))}
+            </div>
+          </div>
+          {cols.map((c) => (
+            <div key={c.title} className="lg:col-span-2">
+              <div className="text-[10px] tracking-[0.3em] uppercase text-[#A06850] mb-5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{c.title}</div>
+              <ul className="flex flex-col gap-3">
+                {c.links.map((l) => <li key={l}><a href="#" className="text-[14px] text-[#F5EDE0]/70 hover:text-[#F5EDE0] transition-colors">{l}</a></li>)}
+              </ul>
+            </div>
+          ))}
+          <div className="lg:col-span-2">
+            <div className="text-[10px] tracking-[0.3em] uppercase text-[#A06850] mb-5" style={{ fontFamily: '"JetBrains Mono", monospace' }}>Carnet</div>
+            <p className="text-[13px] text-[#F5EDE0]/65 leading-relaxed mb-4">Quatre lettres par an, sur Aix et la saison.</p>
+            <div className="flex border-b border-[#F5EDE0]/30 focus-within:border-[#A06850] transition-colors">
+              <input type="email" placeholder="vous@exemple.fr" className="flex-1 bg-transparent text-[13px] py-3 text-[#F5EDE0] placeholder:text-[#F5EDE0]/40 focus:outline-none" />
+              <button className="text-[#A06850] hover:text-[#F5EDE0] transition-colors">
+                <svg width="20" height="8" viewBox="0 0 20 8" fill="none"><path d="M0 4H19M19 4L15 0M19 4L15 8" stroke="currentColor" strokeWidth="1" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div className="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-[11px] text-[#F5EDE0]/50">
+          <div>© 2026 Life Moment Company · Aix-en-Provence</div>
+          <div className="flex gap-6">
+            {["Mentions légales","Cookies","CGV"].map((l) => <a key={l} href="#" className="hover:text-[#F5EDE0]">{l}</a>)}
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+// BookingModal removed — replaced by ApartmentDetailPage + DirectBookingModal
+function BookingModal_UNUSED({ apartment, onClose }) {
+  if (!apartment) return null;
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-stretch justify-end" onClick={onClose}>
+      <div className="absolute inset-0 bg-[#3A332C]/60 backdrop-blur-sm animate-[fadeIn_0.3s_ease]" />
+      <div className="relative w-full max-w-[680px] bg-[#F5EDE0] overflow-y-auto animate-[slideIn_0.4s_cubic-bezier(0.2,0.8,0.2,1)]" onClick={(e) => e.stopPropagation()}>
+
+        {/* Header */}
+        <div className="sticky top-0 bg-[#F5EDE0]/95 backdrop-blur-md border-b border-[#E8D9C2] px-10 py-5 flex items-center justify-between z-20">
+          <button onClick={onClose} className="w-8 h-8 flex items-center justify-center text-[#3A332C] hover:text-[#A06850] transition-colors text-2xl leading-none" aria-label="Fermer">×</button>
+          <a href={apartment.airbnbUrl} target="_blank" rel="noopener noreferrer"
+            className="text-[11px] tracking-wide text-[#3A332C]/60 hover:text-[#A06850] flex items-center gap-1.5 transition-colors">
+            Voir sur Airbnb
+            <svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2" /></svg>
+          </a>
+        </div>
+
+        {/* Photo gallery */}
+        <div className="relative bg-[#3A332C] overflow-hidden" style={{ aspectRatio: "16/9" }}>
+          <img
+            key={photoIdx}
+            src={imgUrl(photos[photoIdx], 1080)}
+            alt={`${apartment.name} — photo ${photoIdx + 1}`}
+            className="w-full h-full object-cover"
+            style={{ animation: "fadeIn 0.3s ease" }}
+            onError={imgFallback}
+          />
+          {photos.length > 1 && (
+            <>
+              <button onClick={prevPhoto} aria-label="Photo précédente"
+                className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/40 text-white flex items-center justify-center hover:bg-black/60 transition-colors text-xl">
+                ‹
+              </button>
+              <button onClick={nextPhoto} aria-label="Photo suivante"
+                className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/40 text-white flex items-center justify-center hover:bg-black/60 transition-colors text-xl">
+                ›
+              </button>
+              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5">
+                {photos.map((_, i) => (
+                  <button key={i} onClick={(e) => { e.stopPropagation(); setPhotoIdx(i); }}
+                    className={`h-1.5 rounded-full transition-all ${i === photoIdx ? "bg-white w-4" : "w-1.5 bg-white/50 hover:bg-white/80"}`} />
+                ))}
+              </div>
+              <div className="absolute top-4 right-4 bg-black/40 text-white text-[10px] px-2 py-1" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+                {photoIdx + 1} / {photos.length}
+              </div>
+            </>
+          )}
+        </div>
+
+        {/* Miniatures */}
+        {photos.length > 1 && (
+          <div className="flex gap-2 px-10 py-4 overflow-x-auto bg-[#EDE0CC]/50">
+            {photos.map((img, i) => (
+              <button key={i} onClick={() => setPhotoIdx(i)}
+                className={`flex-shrink-0 w-16 h-16 overflow-hidden transition-all ${i === photoIdx ? "ring-2 ring-[#A06850]" : "opacity-60 hover:opacity-100"}`}>
+                <img src={imgUrl(img, 200)} alt="" className="w-full h-full object-cover" onError={imgFallback} />
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* Fiche appartement */}
+        <div className="px-10 pt-8 pb-6">
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <div className="text-[10px] tracking-[0.25em] uppercase text-[#A06850] mb-2" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{apartment.location}</div>
+              <h2 className="text-[36px] text-[#3A332C] tracking-[-0.01em] leading-tight" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apartment.name}</h2>
+            </div>
+            <div className="text-right shrink-0">
+              <div className="flex items-center gap-1.5 justify-end mb-1">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="#3A332C"><path d="M6 0L7.5 4L12 4.5L8.5 7.5L9.5 12L6 9.5L2.5 12L3.5 7.5L0 4.5L4.5 4L6 0Z" /></svg>
+                <span className="text-[15px] text-[#3A332C] font-medium">{apartment.rating}</span>
+              </div>
+              <div className="text-[11px] text-[#3A332C]/50">{apartment.reviews} avis</div>
+            </div>
+          </div>
+
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[12px] text-[#3A332C]/70 border-b border-[#E8D9C2] pb-6">
+            <span className="flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><rect x="1" y="1" width="10" height="10" rx="1"/></svg>
+              {apartment.surface} m²
+            </span>
+            <span className="flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><path d="M1 10V5C1 3 2 2 4 2H8C10 2 11 3 11 5V10"/><path d="M1 7H11"/><path d="M5 7V4H7V7"/></svg>
+              {apartment.bedrooms} chambre{apartment.bedrooms > 1 ? "s" : ""}
+            </span>
+            <span className="flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><circle cx="6" cy="3.5" r="2"/><path d="M1 11c0-2.5 2-4 5-4s5 1.5 5 4"/></svg>
+              {apartment.guests} voyageurs max
+            </span>
+            <span className="flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1"><circle cx="6" cy="6" r="5"/><path d="M6 3V6L8 8"/></svg>
+              Arrivée {apartment.checkin}
+            </span>
+          </div>
+
+          <p className="mt-6 text-[#3A332C]/75 leading-relaxed text-[14px]">{apartment.description}</p>
+
+          {/* Équipements */}
+          <div className="mt-8">
+            <h3 className="text-[18px] text-[#3A332C] mb-5" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Équipements</h3>
+            <div className="grid grid-cols-2 gap-3">
+              {(apartment.amenities || []).map((a) => (
+                <div key={a} className="flex items-center gap-3 text-[13px] text-[#3A332C]/80">
+                  <span className="text-[16px]">{amenityIcons[a] || "✓"}</span>
+                  <span>{a}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Infos pratiques */}
+          <div className="mt-8 p-5 bg-[#EDE0CC]">
+            <div className="grid grid-cols-2 gap-4 text-[12px]">
+              <div>
+                <div className="text-[#3A332C]/50 mb-1" style={{ fontFamily: '"JetBrains Mono", monospace' }}>ARRIVÉE</div>
+                <div className="text-[#3A332C]">À partir de {apartment.checkin}</div>
+              </div>
+              <div>
+                <div className="text-[#3A332C]/50 mb-1" style={{ fontFamily: '"JetBrains Mono", monospace' }}>DÉPART</div>
+                <div className="text-[#3A332C]">Avant {apartment.checkout}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Avis clients */}
+        {(() => {
+          const aptReviews = REVIEWS.filter(r => r.apt === apartment.name);
+          if (!aptReviews.length) return null;
+          return (
+            <div className="px-10 pt-8 pb-2">
+              <h3 className="text-[18px] text-[#3A332C] mb-6" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>
+                Avis clients
+                <span className="ml-3 text-[12px] text-[#3A332C]/50 font-normal" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+                  {apartment.rating} · {apartment.reviews} avis
+                </span>
+              </h3>
+              <div className="flex flex-col gap-5">
+                {aptReviews.map((r, i) => (
+                  <div key={i} className="border-b border-[#E8D9C2] pb-5 last:border-0">
+                    <div className="flex items-center gap-3 mb-2">
+                      <div className="w-9 h-9 rounded-full bg-[#3A332C] flex items-center justify-center text-[#F5EDE0] text-[13px] font-medium shrink-0">
+                        {r.name.charAt(0)}
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#3A332C] font-medium">{r.name} <span className="text-[#3A332C]/40 font-normal">· {r.origin}</span></div>
+                        <div className="text-[11px] text-[#3A332C]/40" style={{ fontFamily: '"JetBrains Mono", monospace' }}>{r.date}</div>
+                      </div>
+                      <div className="ml-auto text-[13px] text-[#A06850]">{r.note}</div>
+                    </div>
+                    <p className="text-[13px] text-[#3A332C]/70 leading-relaxed">{r.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })()}
+
+        {/* Bloc réservation — redirection externe */}
+        <div className="px-10 py-8 border-t border-[#E8D9C2]">
+          <div className="flex items-baseline justify-between mb-8">
+            <h3 className="text-[22px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>Réserver</h3>
+            <div>
+              <span className="text-[24px] text-[#3A332C]" style={{ fontFamily: '"Playfair Display", Georgia, serif' }}>{apartment.price}€</span>
+              <span className="text-[12px] text-[#3A332C]/60 ml-1">/ nuit</span>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-3">
+            <a href={apartment.airbnbUrl} target="_blank" rel="noopener noreferrer"
+              className="w-full bg-[#3A332C] text-[#F5EDE0] px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A06850] transition-colors flex items-center justify-between group">
+              <span>Réserver sur Airbnb</span>
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none" className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1.2" /></svg>
+            </a>
+            {apartment.bookingUrl ? (
+              <a href={apartment.bookingUrl} target="_blank" rel="noopener noreferrer"
+                className="w-full border border-[#E8D9C2] text-[#3A332C]/80 px-6 py-4 text-[12px] tracking-[0.2em] uppercase hover:bg-[#EDE0CC] hover:border-[#3A332C] transition-colors flex items-center justify-between group">
+                <span>Réserver sur Booking</span>
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"><path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" strokeWidth="1" /></svg>
+              </a>
+            ) : (
+              <div className="w-full border border-[#E8D9C2] text-[#3A332C]/40 px-6 py-4 text-[12px] tracking-[0.2em] uppercase flex items-center justify-between cursor-not-allowed">
+                <span>Réserver sur Booking</span>
+                <span className="text-[10px] normal-case tracking-normal">Bientôt disponible</span>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// APP
+// ─────────────────────────────────────────────────────────────────────────────
+const TWEAK_DEFAULTS = {
+  accentColor: "#A06850", bgColor: "#F5EDE0", sectionBgColor: "#EDE0CC",
+  textColor: "#3A332C", darkBgColor: "#2A2520",
+  showActivities: true, showTestimonials: true, showBookingStrip: true,
+};
+
+function App() {
+  const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
+  const [view, setView] = useState('home');
+  const [currentApartment, setCurrentApartment] = useState(null);
+  const [searchFilters, setSearchFilters] = useState(null);
+  const [calendarOpen, setCalendarOpen] = useState(false);
+  const setMany = (obj) => setTweak(obj);
+
+  const handleSearch = (filters) => {
+    setSearchFilters(filters);
+    setView('apartments');
+    window.scrollTo(0, 0);
+  };
+
+  const openApartment = (apt) => {
+    setCurrentApartment(apt);
+    setView('apartment');
+    window.scrollTo(0, 0);
+  };
+
+  return (
+    <div style={{ background: tweaks.bgColor, color: tweaks.textColor, minHeight: "100vh" }}>
+      {view !== 'apartment' && (
+        <Header
+          onReserve={() => { setView('apartments'); window.scrollTo(0,0); }}
+          onNavigate={(v) => { setView(v); window.scrollTo(0,0); }}
+        />
+      )}
+      {view === 'home' && (
+        <>
+          <Hero onSearch={handleSearch} onCalendar={() => setCalendarOpen(true)} />
+          <Collection onSelect={openApartment} />
+          {tweaks.showActivities && <Activities />}
+          {tweaks.showTestimonials && <Testimonials />}
+          {tweaks.showBookingStrip && <BookingStrip onReserve={() => { setView('apartments'); window.scrollTo(0,0); }} />}
+          <Footer />
+        </>
+      )}
+      {view === 'apartments' && (
+        <ApartmentsPage
+          searchFilters={searchFilters}
+          onSelect={openApartment}
+          onBack={() => { setView('home'); setSearchFilters(null); }}
+          onCalendar={() => setCalendarOpen(true)}
+        />
+      )}
+      {view === 'apartment' && currentApartment && (
+        <ApartmentDetailPage
+          apartment={currentApartment}
+          onBack={() => { setView('apartments'); window.scrollTo(0,0); }}
+          onCalendar={() => setCalendarOpen(true)}
+        />
+      )}
+      {calendarOpen && <AvailabilityCalendar onClose={() => setCalendarOpen(false)} />}
+      <TweaksPanel title="Tweaks">
+        <TweakSection label="PRESETS" />
+        <TweakButton label="🌅 Provençal" onClick={() => setMany({ accentColor:"#A06850", bgColor:"#F5EDE0", sectionBgColor:"#EDE0CC", textColor:"#3A332C", darkBgColor:"#2A2520" })} />
+        <TweakButton label="🖤 Dark Luxury" onClick={() => setMany({ accentColor:"#C9A876", bgColor:"#0A0908", sectionBgColor:"#1A1612", textColor:"#E8DBC4", darkBgColor:"#0A0908" })} />
+        <TweakButton label="🌿 Olivier" onClick={() => setMany({ accentColor:"#6B7A4F", bgColor:"#F5F1E8", sectionBgColor:"#E8E5D5", textColor:"#3A4030", darkBgColor:"#2A3020" })} />
+        <TweakButton label="🍑 Pêche" onClick={() => setMany({ accentColor:"#C9A04A", bgColor:"#FAEFE0", sectionBgColor:"#F2DCC0", textColor:"#3A332C", darkBgColor:"#A06850" })} />
+        <TweakSection label="COULEURS" />
+        <TweakColor label="Accent"   value={tweaks.accentColor}    onChange={v => setTweak("accentColor", v)} />
+        <TweakColor label="Fond"     value={tweaks.bgColor}        onChange={v => setTweak("bgColor", v)} />
+        <TweakColor label="Sections" value={tweaks.sectionBgColor} onChange={v => setTweak("sectionBgColor", v)} />
+        <TweakColor label="Texte"    value={tweaks.textColor}      onChange={v => setTweak("textColor", v)} />
+        <TweakSection label="SECTIONS" />
+        <TweakToggle label="À voir à Aix"  value={tweaks.showActivities}   onChange={v => setTweak("showActivities", v)} />
+        <TweakToggle label="Témoignages"   value={tweaks.showTestimonials} onChange={v => setTweak("showTestimonials", v)} />
+        <TweakToggle label="Bandeau résa"  value={tweaks.showBookingStrip} onChange={v => setTweak("showBookingStrip", v)} />
+      </TweaksPanel>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>
